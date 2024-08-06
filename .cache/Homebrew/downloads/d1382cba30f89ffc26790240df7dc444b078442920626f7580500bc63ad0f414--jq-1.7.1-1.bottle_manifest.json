@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 2,
+  "manifests": [
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:f27ef8421c1b48fb42edc0a1a17643cdbf087c48a8581e5b7b22911b4640dfab",
+      "size": 2114,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 12.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.7.1.arm64_monterey.1",
+        "sh.brew.bottle.digest": "8f8c06332f413f5259b360ed65dc3ef21b5d3f2fff35160bc12367e53cbd06bf",
+        "sh.brew.bottle.size": "543411",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.3.11-10-g1b0fdae\",\"changed_files\":[\"lib/pkgconfig/libjq.pc\"],\"source_modified_time\":1702495471,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"oniguruma\",\"version\":\"6.9.9\",\"revision\":0,\"pkg_version\":\"6.9.9\",\"declared_directly\":true}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 12.7\",\"cpu_family\":\"dunno\",\"xcode\":\"14.2\",\"clt\":\"14.2.0.0.1.1668646533\",\"preferred_perl\":\"5.30\"}}",
+        "sh.brew.path_exec_files": "bin/jq"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:090dd814e5c32682b5f00302e0ff9d741865c6641823d7c23dd6684009f3ee37",
+      "size": 2108,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 14.4"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.7.1.arm64_sonoma.1",
+        "sh.brew.bottle.digest": "7d01bc414859db57e055c814daa10e9c586626381ea329862ad4300f9fee78ce",
+        "sh.brew.bottle.size": "539039",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.3.11-10-g1b0fdae\",\"changed_files\":[\"lib/pkgconfig/libjq.pc\"],\"source_modified_time\":1702495471,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"oniguruma\",\"version\":\"6.9.9\",\"revision\":0,\"pkg_version\":\"6.9.9\",\"declared_directly\":true}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 14.4\",\"cpu_family\":\"dunno\",\"xcode\":\"15.3\",\"clt\":\"15.3.0.0.1.1708646388\",\"preferred_perl\":\"5.34\"}}",
+        "sh.brew.path_exec_files": "bin/jq"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:abc9a631a8125b982e97c8497fccecbad6b44dc89e7f5ebb80df56f0ee6f7687",
+      "size": 2111,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 13.6"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.7.1.arm64_ventura.1",
+        "sh.brew.bottle.digest": "b1a185e72ca020f08a8de22fabe1ad2425bf48d2e0378c5e07a6678020fa3e15",
+        "sh.brew.bottle.size": "539038",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.3.11-10-g1b0fdae\",\"changed_files\":[\"lib/pkgconfig/libjq.pc\"],\"source_modified_time\":1702495471,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"oniguruma\",\"version\":\"6.9.9\",\"revision\":0,\"pkg_version\":\"6.9.9\",\"declared_directly\":true}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 13.6\",\"cpu_family\":\"dunno\",\"xcode\":\"15.2\",\"clt\":\"15.1.0.0.1.1700200546\",\"preferred_perl\":\"5.30\"}}",
+        "sh.brew.path_exec_files": "bin/jq"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:f61248d308bb8eaf0fbc7461c8dd5ab7bfb9a393e51bf523e98cccf068d711d3",
+      "size": 2098,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 12.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.7.1.monterey.1",
+        "sh.brew.bottle.digest": "25aab2c539a41e4d67cd3d44353aac3cdd159ea815fec2b8dd82fbf038c559cc",
+        "sh.brew.bottle.size": "548853",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.3.11-10-g1b0fdae\",\"changed_files\":[\"lib/pkgconfig/libjq.pc\"],\"source_modified_time\":1702495471,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"oniguruma\",\"version\":\"6.9.9\",\"revision\":0,\"pkg_version\":\"6.9.9\",\"declared_directly\":true}],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 12.7\",\"cpu_family\":\"penryn\",\"xcode\":\"14.2\",\"clt\":\"14.2.0.0.1.1668646533\",\"preferred_perl\":\"5.30\"}}",
+        "sh.brew.path_exec_files": "bin/jq"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:f5f6fd6cac117858c7fd6ec22395cc55dd2f30f2f963f1313bbeb4fc0b7e14d2",
+      "size": 2092,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 14.4"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.7.1.sonoma.1",
+        "sh.brew.bottle.digest": "6bc01de99fd7f091b86880534842132a876f2d3043e3932ea75efc5f51c40aea",
+        "sh.brew.bottle.size": "548712",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.3.11-10-g1b0fdae\",\"changed_files\":[\"lib/pkgconfig/libjq.pc\"],\"source_modified_time\":1702495471,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"oniguruma\",\"version\":\"6.9.9\",\"revision\":0,\"pkg_version\":\"6.9.9\",\"declared_directly\":true}],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 14.4\",\"cpu_family\":\"penryn\",\"xcode\":\"15.3\",\"clt\":\"15.3.0.0.1.1708646388\",\"preferred_perl\":\"5.34\"}}",
+        "sh.brew.path_exec_files": "bin/jq"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:96d69fab9f17df91b73dbdb5e3fcce65e5599905e56f318a4d0151ad8effc793",
+      "size": 2095,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 13.6"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.7.1.ventura.1",
+        "sh.brew.bottle.digest": "03227348d3845fe16ed261ad020402c1f23c56e73f65799ce278af4bac63c799",
+        "sh.brew.bottle.size": "549236",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.3.11-10-g1b0fdae\",\"changed_files\":[\"lib/pkgconfig/libjq.pc\"],\"source_modified_time\":1702495471,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"oniguruma\",\"version\":\"6.9.9\",\"revision\":0,\"pkg_version\":\"6.9.9\",\"declared_directly\":true}],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 13.6\",\"cpu_family\":\"penryn\",\"xcode\":\"15.2\",\"clt\":\"15.1.0.0.1.1700200546\",\"preferred_perl\":\"5.30\"}}",
+        "sh.brew.path_exec_files": "bin/jq"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:891c8a3c20f4afa3a228549caa49303a2c68ca1ddfb5c158c127fb2a8b63c39d",
+      "size": 2174,
+      "platform": {
+        "architecture": "amd64",
+        "os": "linux",
+        "os.version": "Ubuntu 22.04.4"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.7.1.x86_64_linux.1",
+        "sh.brew.bottle.cpu.variant": "core2",
+        "sh.brew.bottle.digest": "9559d8278cf20ad0294f2059855e1bc9d2bcabfd2bd5b5774c66006d1f201ad8",
+        "sh.brew.bottle.glibc.version": "2.35",
+        "sh.brew.bottle.size": "647697",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.3.11-10-g1b0fdae\",\"changed_files\":[\"lib/pkgconfig/libjq.pc\"],\"source_modified_time\":1702495471,\"compiler\":\"gcc-11\",\"runtime_dependencies\":[{\"full_name\":\"oniguruma\",\"version\":\"6.9.9\",\"revision\":0,\"pkg_version\":\"6.9.9\",\"declared_directly\":true}],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Linux\",\"os_version\":\"Ubuntu 22.04.4\",\"cpu_family\":\"zen3\",\"glibc_version\":\"2.35\",\"oldest_cpu_family\":\"core2\"}}",
+        "sh.brew.path_exec_files": "bin/jq"
+      }
+    }
+  ],
+  "annotations": {
+    "com.github.package.type": "homebrew_bottle",
+    "org.opencontainers.image.created": "2024-07-29",
+    "org.opencontainers.image.description": "Lightweight and flexible command-line JSON processor",
+    "org.opencontainers.image.documentation": "https://formulae.brew.sh/formula/jq",
+    "org.opencontainers.image.license": "MIT",
+    "org.opencontainers.image.ref.name": "1.7.1-1",
+    "org.opencontainers.image.revision": "689e017e3c2617137e171c0d30e834f493b7d16d",
+    "org.opencontainers.image.source": "https://github.com/homebrew/homebrew-core/blob/689e017e3c2617137e171c0d30e834f493b7d16d/Formula/j/jq.rb",
+    "org.opencontainers.image.title": "jq",
+    "org.opencontainers.image.url": "https://jqlang.github.io/jq/",
+    "org.opencontainers.image.vendor": "homebrew",
+    "org.opencontainers.image.version": "1.7.1"
+  }
+}

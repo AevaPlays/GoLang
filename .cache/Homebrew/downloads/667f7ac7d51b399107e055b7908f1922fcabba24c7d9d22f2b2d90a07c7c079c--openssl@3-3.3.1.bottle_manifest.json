@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 2,
+  "manifests": [
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:7c7e852fa85eaefb3bf8f4e2ff79fa636c47c395cd0def9bf9c69541798bc839",
+      "size": 2171,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 12.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "3.3.1.arm64_monterey",
+        "sh.brew.bottle.digest": "0d88c67b408ad9520a28d195418d14875f2237fbd808114763f980a7a9190831",
+        "sh.brew.bottle.size": "10013468",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.3.3-26-gb5a8efc\",\"changed_files\":[\"bin/c_rehash\",\"lib/pkgconfig/libcrypto.pc\",\"lib/pkgconfig/libssl.pc\",\"lib/pkgconfig/openssl.pc\"],\"source_modified_time\":1717505584,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"ca-certificates\",\"version\":\"2024-03-11\",\"revision\":0,\"pkg_version\":\"2024-03-11\",\"declared_directly\":true}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 12.7\",\"cpu_family\":\"dunno\",\"xcode\":\"14.2\",\"clt\":\"14.2.0.0.1.1668646533\",\"preferred_perl\":\"5.30\"}}"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:e7a844a59da19915be32d23ffa9b7a6f6074c5e91c09cc9476642d53d0ae7da0",
+      "size": 2165,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 14.4"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "3.3.1.arm64_sonoma",
+        "sh.brew.bottle.digest": "d57cf59ebcfa7755895707f5eab2c07cbcc177b1c1803d160a8633db99b110ba",
+        "sh.brew.bottle.size": "10011483",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.3.3-26-gb5a8efc\",\"changed_files\":[\"bin/c_rehash\",\"lib/pkgconfig/libcrypto.pc\",\"lib/pkgconfig/libssl.pc\",\"lib/pkgconfig/openssl.pc\"],\"source_modified_time\":1717505584,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"ca-certificates\",\"version\":\"2024-03-11\",\"revision\":0,\"pkg_version\":\"2024-03-11\",\"declared_directly\":true}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 14.4\",\"cpu_family\":\"dunno\",\"xcode\":\"15.3\",\"clt\":\"15.3.0.0.1.1708646388\",\"preferred_perl\":\"5.34\"}}"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:d0b96fa5611f9ced9fd8d027f7773a40228d59874cd912c9f0b5587dbfe902ad",
+      "size": 2168,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 13.6"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "3.3.1.arm64_ventura",
+        "sh.brew.bottle.digest": "09883397c900867cc82802c965b617ccb129619b4a63955e69b49727e32f8dfa",
+        "sh.brew.bottle.size": "10011965",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.3.3-26-gb5a8efc\",\"changed_files\":[\"bin/c_rehash\",\"lib/pkgconfig/libcrypto.pc\",\"lib/pkgconfig/libssl.pc\",\"lib/pkgconfig/openssl.pc\"],\"source_modified_time\":1717505584,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"ca-certificates\",\"version\":\"2024-03-11\",\"revision\":0,\"pkg_version\":\"2024-03-11\",\"declared_directly\":true}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 13.6\",\"cpu_family\":\"dunno\",\"xcode\":\"15.2\",\"clt\":\"15.1.0.0.1.1700200546\",\"preferred_perl\":\"5.30\"}}"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:779cf36d2d5a73d2db2a33cf2fe168bd564db0fe7c83c91748b9a00f44d0f9b4",
+      "size": 2276,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 12.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "3.3.1.monterey",
+        "sh.brew.bottle.digest": "06e6ff16eb23a8fd4dc9222e6cf5bcf2b680d250ba0233e6e0c0dc6e9616cb34",
+        "sh.brew.bottle.size": "9213023",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.3.3-26-gb5a8efc\",\"changed_files\":[\"bin/c_rehash\",\"lib/pkgconfig/libcrypto.pc\",\"lib/pkgconfig/libssl.pc\",\"lib/pkgconfig/openssl.pc\",\"share/man/man1/openssl-ca.1ssl\",\"share/man/man7/fips_module.7ssl\",\"share/man/man7/ossl-guide-tls-introduction.7ssl\"],\"source_modified_time\":1717505584,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"ca-certificates\",\"version\":\"2024-03-11\",\"revision\":0,\"pkg_version\":\"2024-03-11\",\"declared_directly\":true}],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 12.7\",\"cpu_family\":\"penryn\",\"xcode\":\"14.2\",\"clt\":\"14.2.0.0.1.1668646533\",\"preferred_perl\":\"5.30\"}}"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:c67d8a2dded18b5911847162f9abe727a8b0fc942422a406ade7d56fa20cc707",
+      "size": 2270,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 14.4"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "3.3.1.sonoma",
+        "sh.brew.bottle.digest": "ec3aa180c8c474ad3eece67ddcff9bd1f17992d89da91f71431354fd849adc1f",
+        "sh.brew.bottle.size": "9193797",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.3.3-26-gb5a8efc\",\"changed_files\":[\"bin/c_rehash\",\"lib/pkgconfig/libcrypto.pc\",\"lib/pkgconfig/libssl.pc\",\"lib/pkgconfig/openssl.pc\",\"share/man/man1/openssl-ca.1ssl\",\"share/man/man7/fips_module.7ssl\",\"share/man/man7/ossl-guide-tls-introduction.7ssl\"],\"source_modified_time\":1717505584,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"ca-certificates\",\"version\":\"2024-03-11\",\"revision\":0,\"pkg_version\":\"2024-03-11\",\"declared_directly\":true}],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 14.4\",\"cpu_family\":\"penryn\",\"xcode\":\"15.3\",\"clt\":\"15.3.0.0.1.1708646388\",\"preferred_perl\":\"5.34\"}}"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:60817f839cb7e9cfe456556f6d8d762584576df9f1ad6d92a54a6715fca2eca7",
+      "size": 2273,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 13.6"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "3.3.1.ventura",
+        "sh.brew.bottle.digest": "dfedf75692505f5d750dd5af97d0a4ea0a9cf24112e1e9339dc802658711a3e6",
+        "sh.brew.bottle.size": "9196812",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.3.3-26-gb5a8efc\",\"changed_files\":[\"bin/c_rehash\",\"lib/pkgconfig/libcrypto.pc\",\"lib/pkgconfig/libssl.pc\",\"lib/pkgconfig/openssl.pc\",\"share/man/man1/openssl-ca.1ssl\",\"share/man/man7/fips_module.7ssl\",\"share/man/man7/ossl-guide-tls-introduction.7ssl\"],\"source_modified_time\":1717505584,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"ca-certificates\",\"version\":\"2024-03-11\",\"revision\":0,\"pkg_version\":\"2024-03-11\",\"declared_directly\":true}],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 13.6\",\"cpu_family\":\"penryn\",\"xcode\":\"15.2\",\"clt\":\"15.1.0.0.1.1700200546\",\"preferred_perl\":\"5.30\"}}"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:2b14b7eb9b211f8c6afa88b0cd61014b96f9b953c0d394820faafc0a4228c49e",
+      "size": 2231,
+      "platform": {
+        "architecture": "amd64",
+        "os": "linux",
+        "os.version": "Ubuntu 22.04.4"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "3.3.1.x86_64_linux",
+        "sh.brew.bottle.cpu.variant": "core2",
+        "sh.brew.bottle.digest": "d84029bfaf8a5452329d7e2535ba32d720b361b398e46051ee6090ff989dfd55",
+        "sh.brew.bottle.glibc.version": "2.35",
+        "sh.brew.bottle.size": "10216499",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.3.3-26-gb5a8efc\",\"changed_files\":[\"bin/c_rehash\",\"lib/pkgconfig/libcrypto.pc\",\"lib/pkgconfig/libssl.pc\",\"lib/pkgconfig/openssl.pc\"],\"source_modified_time\":1717505584,\"compiler\":\"gcc-11\",\"runtime_dependencies\":[{\"full_name\":\"ca-certificates\",\"version\":\"2024-03-11\",\"revision\":0,\"pkg_version\":\"2024-03-11\",\"declared_directly\":true}],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Linux\",\"os_version\":\"Ubuntu 22.04.4\",\"cpu_family\":\"zen3\",\"glibc_version\":\"2.35\",\"oldest_cpu_family\":\"core2\"}}"
+      }
+    }
+  ],
+  "annotations": {
+    "com.github.package.type": "homebrew_bottle",
+    "org.opencontainers.image.created": "2024-06-04",
+    "org.opencontainers.image.description": "Cryptography and SSL/TLS Toolkit",
+    "org.opencontainers.image.documentation": "https://formulae.brew.sh/formula/openssl@3",
+    "org.opencontainers.image.license": "Apache-2.0",
+    "org.opencontainers.image.ref.name": "3.3.1",
+    "org.opencontainers.image.revision": "b9656ef1a25c3743b7456c3ee39532f9586448fe",
+    "org.opencontainers.image.source": "https://github.com/homebrew/homebrew-core/blob/b9656ef1a25c3743b7456c3ee39532f9586448fe/Formula/o/openssl@3.rb",
+    "org.opencontainers.image.title": "openssl@3",
+    "org.opencontainers.image.url": "https://openssl.org/",
+    "org.opencontainers.image.vendor": "homebrew",
+    "org.opencontainers.image.version": "3.3.1"
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 2,
+  "manifests": [
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:d4e7715d42ac1004bbcac8c38a4dbe148ba6f1000c80664f3b60f537e5e52a1d",
+      "size": 3513,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 12.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "9.5.arm64_monterey.1",
+        "sh.brew.bottle.digest": "90d7e3a73c196e1c96f740fc566bf0aa331444eb83b39c85c84d78b491057724",
+        "sh.brew.bottle.size": "4635643",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.3.9-21-g53e8d40\",\"changed_files\":[],\"source_modified_time\":1711638784,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"gmp\",\"version\":\"6.3.0\",\"revision\":0,\"pkg_version\":\"6.3.0\",\"declared_directly\":true}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 12.7\",\"cpu_family\":\"dunno\",\"xcode\":\"14.2\",\"clt\":\"14.2.0.0.1.1668646533\",\"preferred_perl\":\"5.30\"}}",
+        "sh.brew.path_exec_files": "bin/md5sum,bin/gsha512sum,bin/gusers,bin/gprintenv,bin/gmknod,bin/shuf,bin/gdd,bin/gtsort,bin/grealpath,bin/grmdir,bin/gfold,bin/gnl,bin/greadlink,bin/gshred,bin/gmv,bin/runcon,bin/gmkdir,bin/gkill,bin/guniq,bin/gpr,bin/truncate,bin/ptx,bin/ghead,bin/glink,bin/gstat,bin/gmktemp,bin/gyes,bin/gsha1sum,bin/b2sum,bin/grm,bin/gsha256sum,bin/gfalse,bin/gwho,bin/gcut,bin/gvdir,bin/gdir,bin/gchmod,bin/gbase32,bin/sha224sum,bin/ghostid,bin/gnohup,bin/gtr,bin/gdirname,bin/gsha384sum,bin/gchroot,bin/gpaste,bin/realpath,bin/timeout,bin/tac,bin/numfmt,bin/gid,bin/gpinky,bin/genv,bin/basenc,bin/nproc,bin/gln,bin/gbasename,bin/gtruncate,bin/stdbuf,bin/chcon,bin/gcp,bin/gls,bin/factor,bin/gtrue,bin/gchown,bin/gsync,bin/guptime,bin/gsum,bin/gtac,bin/gexpand,bin/gruncon,bin/gpathchk,bin/gnice,bin/gecho,bin/gdu,bin/gb2sum,bin/gtouch,bin/gmkfifo,bin/gdf,bin/gjoin,bin/gtest,bin/gmd5sum,bin/gunexpand,bin/gsort,bin/gshuf,bin/gfmt,bin/gunlink,bin/gcsplit,bin/g[,bin/gwhoami,bin/gsplit,bin/gseq,bin/sha1sum,bin/sha256sum,bin/gdircolors,bin/ginstall,bin/gsha224sum,bin/shred,bin/sha384sum,bin/gcomm,bin/gtty,bin/gcksum,bin/gexpr,bin/gbase64,bin/gwc,bin/gnproc,bin/base32,bin/gptx,bin/gtimeout,bin/pinky,bin/hostid,bin/gpwd,bin/gtail,bin/gchcon,bin/glogname,bin/guname,bin/gtee,bin/gstty,bin/gchgrp,bin/gcat,bin/ggroups,bin/gsleep,bin/sha512sum,bin/gfactor,bin/god,bin/gprintf,bin/gstdbuf,bin/gnumfmt,bin/gbasenc,bin/gdate"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:aa586329508b6050a81edc02ea4335d85b95eda49a7bffa9f3537becf224ef9d",
+      "size": 3481,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 14.4"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "9.5.arm64_sonoma.1",
+        "sh.brew.bottle.digest": "4b8602d2400cc9b70d4ce3deefc551fc590c57d6fd4260a212fb0e6469faad36",
+        "sh.brew.bottle.size": "4578689",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.3.9-21-g53e8d40\",\"changed_files\":[],\"source_modified_time\":1711638784,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"gmp\",\"version\":\"6.3.0\",\"revision\":0,\"pkg_version\":\"6.3.0\",\"declared_directly\":true}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 14.4\",\"cpu_family\":\"dunno\",\"xcode\":\"15.3\",\"clt\":\"15.3.0.0.1.1708646388\",\"preferred_perl\":\"5.34\"}}",
+        "sh.brew.path_exec_files": "bin/md5sum,bin/gsha512sum,bin/gusers,bin/gprintenv,bin/gmknod,bin/shuf,bin/gdd,bin/gtsort,bin/grealpath,bin/grmdir,bin/gfold,bin/gnl,bin/greadlink,bin/gshred,bin/gmv,bin/runcon,bin/gmkdir,bin/gkill,bin/guniq,bin/gpr,bin/ptx,bin/ghead,bin/glink,bin/gstat,bin/gmktemp,bin/gyes,bin/gsha1sum,bin/b2sum,bin/grm,bin/gsha256sum,bin/gfalse,bin/gwho,bin/gcut,bin/gvdir,bin/gdir,bin/gchmod,bin/gbase32,bin/sha224sum,bin/ghostid,bin/gnohup,bin/gtr,bin/gdirname,bin/gsha384sum,bin/gchroot,bin/gpaste,bin/timeout,bin/tac,bin/numfmt,bin/gid,bin/gpinky,bin/genv,bin/basenc,bin/nproc,bin/gln,bin/gbasename,bin/gtruncate,bin/stdbuf,bin/chcon,bin/gcp,bin/gls,bin/factor,bin/gtrue,bin/gchown,bin/gsync,bin/guptime,bin/gsum,bin/gtac,bin/gexpand,bin/gruncon,bin/gpathchk,bin/gnice,bin/gecho,bin/gdu,bin/gb2sum,bin/gtouch,bin/gmkfifo,bin/gdf,bin/gjoin,bin/gtest,bin/gmd5sum,bin/gunexpand,bin/gsort,bin/gshuf,bin/gfmt,bin/gunlink,bin/gcsplit,bin/g[,bin/gwhoami,bin/gsplit,bin/gseq,bin/sha1sum,bin/sha256sum,bin/gdircolors,bin/ginstall,bin/gsha224sum,bin/shred,bin/sha384sum,bin/gcomm,bin/gtty,bin/gcksum,bin/gexpr,bin/gbase64,bin/gwc,bin/gnproc,bin/base32,bin/gptx,bin/gtimeout,bin/pinky,bin/hostid,bin/gpwd,bin/gtail,bin/gchcon,bin/glogname,bin/guname,bin/gtee,bin/gstty,bin/gchgrp,bin/gcat,bin/ggroups,bin/gsleep,bin/sha512sum,bin/gfactor,bin/god,bin/gprintf,bin/gstdbuf,bin/gnumfmt,bin/gbasenc,bin/gdate"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:6633fd4914406589f6e6cc4a9bb95ef8900b24eabbed5a3d00ce3342e009376b",
+      "size": 3484,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 13.6"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "9.5.arm64_ventura.1",
+        "sh.brew.bottle.digest": "b9fb235fc83dcbe57b25d3a053da0865265fe1d33cd9a7e809fe9b2dedab913d",
+        "sh.brew.bottle.size": "4596528",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.3.9-21-g53e8d40\",\"changed_files\":[],\"source_modified_time\":1711638784,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"gmp\",\"version\":\"6.3.0\",\"revision\":0,\"pkg_version\":\"6.3.0\",\"declared_directly\":true}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 13.6\",\"cpu_family\":\"dunno\",\"xcode\":\"15.2\",\"clt\":\"15.1.0.0.1.1700200546\",\"preferred_perl\":\"5.30\"}}",
+        "sh.brew.path_exec_files": "bin/md5sum,bin/gsha512sum,bin/gusers,bin/gprintenv,bin/gmknod,bin/shuf,bin/gdd,bin/gtsort,bin/grealpath,bin/grmdir,bin/gfold,bin/gnl,bin/greadlink,bin/gshred,bin/gmv,bin/runcon,bin/gmkdir,bin/gkill,bin/guniq,bin/gpr,bin/ptx,bin/ghead,bin/glink,bin/gstat,bin/gmktemp,bin/gyes,bin/gsha1sum,bin/b2sum,bin/grm,bin/gsha256sum,bin/gfalse,bin/gwho,bin/gcut,bin/gvdir,bin/gdir,bin/gchmod,bin/gbase32,bin/sha224sum,bin/ghostid,bin/gnohup,bin/gtr,bin/gdirname,bin/gsha384sum,bin/gchroot,bin/gpaste,bin/timeout,bin/tac,bin/numfmt,bin/gid,bin/gpinky,bin/genv,bin/basenc,bin/nproc,bin/gln,bin/gbasename,bin/gtruncate,bin/stdbuf,bin/chcon,bin/gcp,bin/gls,bin/factor,bin/gtrue,bin/gchown,bin/gsync,bin/guptime,bin/gsum,bin/gtac,bin/gexpand,bin/gruncon,bin/gpathchk,bin/gnice,bin/gecho,bin/gdu,bin/gb2sum,bin/gtouch,bin/gmkfifo,bin/gdf,bin/gjoin,bin/gtest,bin/gmd5sum,bin/gunexpand,bin/gsort,bin/gshuf,bin/gfmt,bin/gunlink,bin/gcsplit,bin/g[,bin/gwhoami,bin/gsplit,bin/gseq,bin/sha1sum,bin/sha256sum,bin/gdircolors,bin/ginstall,bin/gsha224sum,bin/shred,bin/sha384sum,bin/gcomm,bin/gtty,bin/gcksum,bin/gexpr,bin/gbase64,bin/gwc,bin/gnproc,bin/base32,bin/gptx,bin/gtimeout,bin/pinky,bin/hostid,bin/gpwd,bin/gtail,bin/gchcon,bin/glogname,bin/guname,bin/gtee,bin/gstty,bin/gchgrp,bin/gcat,bin/ggroups,bin/gsleep,bin/sha512sum,bin/gfactor,bin/god,bin/gprintf,bin/gstdbuf,bin/gnumfmt,bin/gbasenc,bin/gdate"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:c50354885c73f0f438361b7e05a933dc1f0f7e7665535784ce02704617b63aa1",
+      "size": 3510,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 12.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "9.5.monterey.1",
+        "sh.brew.bottle.digest": "0177633e7a1b426030d1172b7237c765f96be4ef54c4e455f99fc65ff3d60119",
+        "sh.brew.bottle.size": "5020437",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.3.9-21-g53e8d40\",\"changed_files\":[\"ChangeLog\"],\"source_modified_time\":1711638784,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"gmp\",\"version\":\"6.3.0\",\"revision\":0,\"pkg_version\":\"6.3.0\",\"declared_directly\":true}],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 12.7\",\"cpu_family\":\"penryn\",\"xcode\":\"14.2\",\"clt\":\"14.2.0.0.1.1668646533\",\"preferred_perl\":\"5.30\"}}",
+        "sh.brew.path_exec_files": "bin/md5sum,bin/gsha512sum,bin/gusers,bin/gprintenv,bin/gmknod,bin/shuf,bin/gdd,bin/gtsort,bin/grealpath,bin/grmdir,bin/gfold,bin/gnl,bin/greadlink,bin/gshred,bin/gmv,bin/runcon,bin/gmkdir,bin/gkill,bin/guniq,bin/gpr,bin/truncate,bin/ptx,bin/ghead,bin/glink,bin/gstat,bin/gmktemp,bin/gyes,bin/gsha1sum,bin/b2sum,bin/grm,bin/gsha256sum,bin/gfalse,bin/gwho,bin/gcut,bin/gvdir,bin/gdir,bin/gchmod,bin/gbase32,bin/sha224sum,bin/ghostid,bin/gnohup,bin/gtr,bin/gdirname,bin/gsha384sum,bin/gchroot,bin/gpaste,bin/realpath,bin/timeout,bin/tac,bin/numfmt,bin/gid,bin/gpinky,bin/genv,bin/basenc,bin/nproc,bin/gln,bin/gbasename,bin/gtruncate,bin/stdbuf,bin/chcon,bin/gcp,bin/gls,bin/factor,bin/gtrue,bin/gchown,bin/gsync,bin/guptime,bin/gsum,bin/gtac,bin/gexpand,bin/gruncon,bin/gpathchk,bin/gnice,bin/gecho,bin/gdu,bin/gb2sum,bin/gtouch,bin/gmkfifo,bin/gdf,bin/gjoin,bin/gtest,bin/gmd5sum,bin/gunexpand,bin/gsort,bin/gshuf,bin/gfmt,bin/gunlink,bin/gcsplit,bin/g[,bin/gwhoami,bin/gsplit,bin/gseq,bin/sha1sum,bin/sha256sum,bin/gdircolors,bin/ginstall,bin/gsha224sum,bin/shred,bin/sha384sum,bin/gcomm,bin/gtty,bin/gcksum,bin/gexpr,bin/gbase64,bin/gwc,bin/gnproc,bin/base32,bin/gptx,bin/gtimeout,bin/pinky,bin/hostid,bin/gpwd,bin/gtail,bin/gchcon,bin/glogname,bin/guname,bin/gtee,bin/gstty,bin/gchgrp,bin/gcat,bin/ggroups,bin/gsleep,bin/sha512sum,bin/gfactor,bin/god,bin/gprintf,bin/gstdbuf,bin/gnumfmt,bin/gbasenc,bin/gdate"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:aa583edf2e14980020b2f14228c1c3d276e7aaae88bd22bf97a63339ac58ef2a",
+      "size": 3478,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 14.4"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "9.5.sonoma.1",
+        "sh.brew.bottle.digest": "a5fee7f3a08317464bd61051a5186ffa6cc7e81fb8de6b6ecee65cbc612a6b6b",
+        "sh.brew.bottle.size": "4897831",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.3.9-21-g53e8d40\",\"changed_files\":[\"ChangeLog\"],\"source_modified_time\":1711638784,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"gmp\",\"version\":\"6.3.0\",\"revision\":0,\"pkg_version\":\"6.3.0\",\"declared_directly\":true}],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 14.4\",\"cpu_family\":\"penryn\",\"xcode\":\"15.3\",\"clt\":\"15.3.0.0.1.1708646388\",\"preferred_perl\":\"5.34\"}}",
+        "sh.brew.path_exec_files": "bin/md5sum,bin/gsha512sum,bin/gusers,bin/gprintenv,bin/gmknod,bin/shuf,bin/gdd,bin/gtsort,bin/grealpath,bin/grmdir,bin/gfold,bin/gnl,bin/greadlink,bin/gshred,bin/gmv,bin/runcon,bin/gmkdir,bin/gkill,bin/guniq,bin/gpr,bin/ptx,bin/ghead,bin/glink,bin/gstat,bin/gmktemp,bin/gyes,bin/gsha1sum,bin/b2sum,bin/grm,bin/gsha256sum,bin/gfalse,bin/gwho,bin/gcut,bin/gvdir,bin/gdir,bin/gchmod,bin/gbase32,bin/sha224sum,bin/ghostid,bin/gnohup,bin/gtr,bin/gdirname,bin/gsha384sum,bin/gchroot,bin/gpaste,bin/timeout,bin/tac,bin/numfmt,bin/gid,bin/gpinky,bin/genv,bin/basenc,bin/nproc,bin/gln,bin/gbasename,bin/gtruncate,bin/stdbuf,bin/chcon,bin/gcp,bin/gls,bin/factor,bin/gtrue,bin/gchown,bin/gsync,bin/guptime,bin/gsum,bin/gtac,bin/gexpand,bin/gruncon,bin/gpathchk,bin/gnice,bin/gecho,bin/gdu,bin/gb2sum,bin/gtouch,bin/gmkfifo,bin/gdf,bin/gjoin,bin/gtest,bin/gmd5sum,bin/gunexpand,bin/gsort,bin/gshuf,bin/gfmt,bin/gunlink,bin/gcsplit,bin/g[,bin/gwhoami,bin/gsplit,bin/gseq,bin/sha1sum,bin/sha256sum,bin/gdircolors,bin/ginstall,bin/gsha224sum,bin/shred,bin/sha384sum,bin/gcomm,bin/gtty,bin/gcksum,bin/gexpr,bin/gbase64,bin/gwc,bin/gnproc,bin/base32,bin/gptx,bin/gtimeout,bin/pinky,bin/hostid,bin/gpwd,bin/gtail,bin/gchcon,bin/glogname,bin/guname,bin/gtee,bin/gstty,bin/gchgrp,bin/gcat,bin/ggroups,bin/gsleep,bin/sha512sum,bin/gfactor,bin/god,bin/gprintf,bin/gstdbuf,bin/gnumfmt,bin/gbasenc,bin/gdate"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:dca56bd3036138fba217dc536019b4e31d45b36ee4c4537de7923e5bd07ae35c",
+      "size": 3481,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 13.6"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "9.5.ventura.1",
+        "sh.brew.bottle.digest": "04d794bfbff9ca92eca0a1df6e863120e6bb280b62b0caffdaabb56c7fbbb6f9",
+        "sh.brew.bottle.size": "4946089",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.3.9-21-g53e8d40\",\"changed_files\":[\"ChangeLog\"],\"source_modified_time\":1711638784,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"gmp\",\"version\":\"6.3.0\",\"revision\":0,\"pkg_version\":\"6.3.0\",\"declared_directly\":true}],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 13.6\",\"cpu_family\":\"penryn\",\"xcode\":\"15.2\",\"clt\":\"15.1.0.0.1.1700200546\",\"preferred_perl\":\"5.30\"}}",
+        "sh.brew.path_exec_files": "bin/md5sum,bin/gsha512sum,bin/gusers,bin/gprintenv,bin/gmknod,bin/shuf,bin/gdd,bin/gtsort,bin/grealpath,bin/grmdir,bin/gfold,bin/gnl,bin/greadlink,bin/gshred,bin/gmv,bin/runcon,bin/gmkdir,bin/gkill,bin/guniq,bin/gpr,bin/ptx,bin/ghead,bin/glink,bin/gstat,bin/gmktemp,bin/gyes,bin/gsha1sum,bin/b2sum,bin/grm,bin/gsha256sum,bin/gfalse,bin/gwho,bin/gcut,bin/gvdir,bin/gdir,bin/gchmod,bin/gbase32,bin/sha224sum,bin/ghostid,bin/gnohup,bin/gtr,bin/gdirname,bin/gsha384sum,bin/gchroot,bin/gpaste,bin/timeout,bin/tac,bin/numfmt,bin/gid,bin/gpinky,bin/genv,bin/basenc,bin/nproc,bin/gln,bin/gbasename,bin/gtruncate,bin/stdbuf,bin/chcon,bin/gcp,bin/gls,bin/factor,bin/gtrue,bin/gchown,bin/gsync,bin/guptime,bin/gsum,bin/gtac,bin/gexpand,bin/gruncon,bin/gpathchk,bin/gnice,bin/gecho,bin/gdu,bin/gb2sum,bin/gtouch,bin/gmkfifo,bin/gdf,bin/gjoin,bin/gtest,bin/gmd5sum,bin/gunexpand,bin/gsort,bin/gshuf,bin/gfmt,bin/gunlink,bin/gcsplit,bin/g[,bin/gwhoami,bin/gsplit,bin/gseq,bin/sha1sum,bin/sha256sum,bin/gdircolors,bin/ginstall,bin/gsha224sum,bin/shred,bin/sha384sum,bin/gcomm,bin/gtty,bin/gcksum,bin/gexpr,bin/gbase64,bin/gwc,bin/gnproc,bin/base32,bin/gptx,bin/gtimeout,bin/pinky,bin/hostid,bin/gpwd,bin/gtail,bin/gchcon,bin/glogname,bin/guname,bin/gtee,bin/gstty,bin/gchgrp,bin/gcat,bin/ggroups,bin/gsleep,bin/sha512sum,bin/gfactor,bin/god,bin/gprintf,bin/gstdbuf,bin/gnumfmt,bin/gbasenc,bin/gdate"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:f006b989c83013fa0f02616ccf5cad3411109015579bfeaaf6e5ee1e3615b72b",
+      "size": 3834,
+      "platform": {
+        "architecture": "amd64",
+        "os": "linux",
+        "os.version": "Ubuntu 22.04.4"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "9.5.x86_64_linux.1",
+        "sh.brew.bottle.cpu.variant": "core2",
+        "sh.brew.bottle.digest": "dffb61fa6e84acde47409b8bec1d9a8fb80bee41370901d7b36049f846a2d49f",
+        "sh.brew.bottle.glibc.version": "2.35",
+        "sh.brew.bottle.size": "7293021",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.3.9-21-g53e8d40\",\"changed_files\":[],\"source_modified_time\":1711638784,\"compiler\":\"gcc-11\",\"runtime_dependencies\":[{\"full_name\":\"gmp\",\"version\":\"6.3.0\",\"revision\":0,\"pkg_version\":\"6.3.0\",\"declared_directly\":true},{\"full_name\":\"attr\",\"version\":\"2.5.2\",\"revision\":0,\"pkg_version\":\"2.5.2\",\"declared_directly\":true},{\"full_name\":\"acl\",\"version\":\"2.3.2\",\"revision\":0,\"pkg_version\":\"2.3.2\",\"declared_directly\":false}],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Linux\",\"os_version\":\"Ubuntu 22.04.4\",\"cpu_family\":\"zen3\",\"glibc_version\":\"2.35\",\"oldest_cpu_family\":\"core2\"}}",
+        "sh.brew.path_exec_files": "bin/gexpand,bin/gsha512sum,bin/guptime,bin/gdirname,bin/gfold,bin/timeout,bin/gdate,bin/gptx,bin/gwho,bin/basenc,bin/ginstall,bin/sha512sum,bin/gdf,bin/gnl,bin/glink,bin/nproc,bin/ghostid,bin/gmd5sum,bin/grealpath,bin/pinky,bin/hostid,bin/sha224sum,bin/gfmt,bin/vdir,bin/gtruncate,bin/gsync,bin/gyes,bin/gtsort,bin/gnice,bin/gwc,bin/chcon,bin/gbasenc,bin/gusers,bin/gchcon,bin/guname,bin/gcut,bin/stdbuf,bin/gfalse,bin/gmknod,bin/gstat,bin/gdir,bin/grmdir,bin/gmv,bin/sha256sum,bin/gmkdir,bin/g[,bin/ghead,bin/gpwd,bin/gexpr,bin/gruncon,bin/gtrue,bin/shred,bin/runcon,bin/gdu,bin/glogname,bin/gfactor,bin/gunexpand,bin/gtouch,bin/gseq,bin/gvdir,bin/gcat,bin/gshuf,bin/realpath,bin/dir,bin/gtee,bin/numfmt,bin/gpaste,bin/gstty,bin/base32,bin/gcksum,bin/gnproc,bin/gsum,bin/gpathchk,bin/gsplit,bin/genv,bin/gbase64,bin/gcsplit,bin/gsha256sum,bin/gnumfmt,bin/guniq,bin/b2sum,bin/gcomm,bin/gtest,bin/gdircolors,bin/gb2sum,bin/gpr,bin/sha384sum,bin/tac,bin/gshred,bin/gmktemp,bin/gsha1sum,bin/gsha224sum,bin/md5sum,bin/gid,bin/truncate,bin/gjoin,bin/gcp,bin/grm,bin/gunlink,bin/gls,bin/gpinky,bin/gecho,bin/gdd,bin/gchroot,bin/gchgrp,bin/gprintf,bin/gmkfifo,bin/gtimeout,bin/gtail,bin/greadlink,bin/gtr,bin/gkill,bin/gsleep,bin/gsort,bin/gchmod,bin/gprintenv,bin/shuf,bin/sha1sum,bin/god,bin/ggroups,bin/gtty,bin/gnohup,bin/ptx,bin/gbasename,bin/gln,bin/gtac,bin/gbase32,bin/gstdbuf,bin/dircolors,bin/gchown,bin/factor,bin/gsha384sum,bin/gwhoami"
+      }
+    }
+  ],
+  "annotations": {
+    "com.github.package.type": "homebrew_bottle",
+    "org.opencontainers.image.created": "2024-07-10",
+    "org.opencontainers.image.description": "GNU File, Shell, and Text utilities",
+    "org.opencontainers.image.documentation": "https://formulae.brew.sh/formula/coreutils",
+    "org.opencontainers.image.license": "GPL-3.0-or-later",
+    "org.opencontainers.image.ref.name": "9.5-1",
+    "org.opencontainers.image.revision": "75174a7781cd3830a2da4f0c35b4f22541715d87",
+    "org.opencontainers.image.source": "https://github.com/homebrew/homebrew-core/blob/75174a7781cd3830a2da4f0c35b4f22541715d87/Formula/c/coreutils.rb",
+    "org.opencontainers.image.title": "coreutils",
+    "org.opencontainers.image.url": "https://www.gnu.org/software/coreutils/",
+    "org.opencontainers.image.vendor": "homebrew",
+    "org.opencontainers.image.version": "9.5"
+  }
+}

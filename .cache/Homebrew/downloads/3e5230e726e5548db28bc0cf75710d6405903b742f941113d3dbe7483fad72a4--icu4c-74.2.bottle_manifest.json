@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 2,
+  "manifests": [
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:24af8442adf8fb46e5216f29ce3a0c3423b664d45c451637a6eee92314224a59",
+      "size": 2098,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 12.6"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "74.2.arm64_monterey",
+        "sh.brew.bottle.digest": "014d11c8918c732dc17f4436d1946584ab42a443355f18096e6d6f3280390330",
+        "sh.brew.bottle.size": "30281419",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.2.9-77-gda44787\",\"changed_files\":[\"bin/icu-config\",\"lib/icu/74.2/Makefile.inc\",\"lib/icu/74.2/pkgdata.inc\",\"lib/pkgconfig/icu-i18n.pc\",\"lib/pkgconfig/icu-io.pc\",\"lib/pkgconfig/icu-uc.pc\"],\"source_modified_time\":1703268527,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 12.6\",\"cpu_family\":\"dunno\",\"xcode\":\"14.2\",\"clt\":\"14.2.0.0.1.1668646533\",\"preferred_perl\":\"5.30\"}}"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:6fd2137df79d2013da0145aef1c3fb15030e7b77519a82886b78e412638bffb5",
+      "size": 2090,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 14"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "74.2.arm64_sonoma",
+        "sh.brew.bottle.digest": "3facc22a7821e01d93a38e371e377f13275299d518929222ed34c77a4f4a65d3",
+        "sh.brew.bottle.size": "30264286",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.2.9-77-gda44787\",\"changed_files\":[\"bin/icu-config\",\"lib/icu/74.2/Makefile.inc\",\"lib/icu/74.2/pkgdata.inc\",\"lib/pkgconfig/icu-i18n.pc\",\"lib/pkgconfig/icu-io.pc\",\"lib/pkgconfig/icu-uc.pc\"],\"source_modified_time\":1703268527,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 14\",\"cpu_family\":\"dunno\",\"xcode\":\"15.1\",\"clt\":\"15.1.0.0.1.1700200546\",\"preferred_perl\":\"5.34\"}}"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:b2eafa22bdf9c789c79945c5315aa776a37eeacd6c22f343db4e9f7ab7684059",
+      "size": 2095,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 13.6"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "74.2.arm64_ventura",
+        "sh.brew.bottle.digest": "3c707a483df52f58010f3ab48f14e6e875cd99aefbac58ed6abf67f59b0a58d8",
+        "sh.brew.bottle.size": "30264765",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.2.9-77-gda44787\",\"changed_files\":[\"bin/icu-config\",\"lib/icu/74.2/Makefile.inc\",\"lib/icu/74.2/pkgdata.inc\",\"lib/pkgconfig/icu-i18n.pc\",\"lib/pkgconfig/icu-io.pc\",\"lib/pkgconfig/icu-uc.pc\"],\"source_modified_time\":1703268527,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 13.6\",\"cpu_family\":\"dunno\",\"xcode\":\"15.1\",\"clt\":\"15.1.0.0.1.1700200546\",\"preferred_perl\":\"5.30\"}}"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:9ea2ca90e3f9a65613346e83143e332c425510e247b65e65e0cc73cdeb93739d",
+      "size": 2082,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 12.6"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "74.2.monterey",
+        "sh.brew.bottle.digest": "899c8988186ea890db0be552eea88bd94496cd4b84217febe89c9b84c9acab7a",
+        "sh.brew.bottle.size": "30104953",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.2.9-77-gda44787\",\"changed_files\":[\"bin/icu-config\",\"lib/icu/74.2/Makefile.inc\",\"lib/icu/74.2/pkgdata.inc\",\"lib/pkgconfig/icu-i18n.pc\",\"lib/pkgconfig/icu-io.pc\",\"lib/pkgconfig/icu-uc.pc\"],\"source_modified_time\":1703268527,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 12.6\",\"cpu_family\":\"penryn\",\"xcode\":\"14.2\",\"clt\":\"14.2.0.0.1.1668646533\",\"preferred_perl\":\"5.30\"}}"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:d1d908ebd1a99d844c719ebecd30b920aa6f8f96bd211514760f9b9627be7dcd",
+      "size": 2074,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 14"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "74.2.sonoma",
+        "sh.brew.bottle.digest": "ac4fb9cc76372d8ad8dff5c740ff2b5b6287a5303de625dd865e7afccbfd6b70",
+        "sh.brew.bottle.size": "30085854",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.2.9-80-g3d3f069\",\"changed_files\":[\"bin/icu-config\",\"lib/icu/74.2/Makefile.inc\",\"lib/icu/74.2/pkgdata.inc\",\"lib/pkgconfig/icu-i18n.pc\",\"lib/pkgconfig/icu-io.pc\",\"lib/pkgconfig/icu-uc.pc\"],\"source_modified_time\":1703268527,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 14\",\"cpu_family\":\"penryn\",\"xcode\":\"15.1\",\"clt\":\"15.1.0.0.1.1700200546\",\"preferred_perl\":\"5.34\"}}"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:76c99b47a2bcf6656a848c8d524145de47a8cc13161b6bbebfaf166ff5e7130c",
+      "size": 2079,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 13.6"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "74.2.ventura",
+        "sh.brew.bottle.digest": "7c966c530b3e01f87be0c46e8969e1801fd7c0d9ad76a0736a6c7767cc87da94",
+        "sh.brew.bottle.size": "30085879",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.2.9-80-g3d3f069\",\"changed_files\":[\"bin/icu-config\",\"lib/icu/74.2/Makefile.inc\",\"lib/icu/74.2/pkgdata.inc\",\"lib/pkgconfig/icu-i18n.pc\",\"lib/pkgconfig/icu-io.pc\",\"lib/pkgconfig/icu-uc.pc\"],\"source_modified_time\":1703268527,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 13.6\",\"cpu_family\":\"penryn\",\"xcode\":\"15.1\",\"clt\":\"15.1.0.0.1.1700200546\",\"preferred_perl\":\"5.30\"}}"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:e92cc2bd2c86288a097727ad1fc51a029b3ed2be8427c56323a8f8deaa093e86",
+      "size": 2188,
+      "platform": {
+        "architecture": "amd64",
+        "os": "linux",
+        "os.version": "Ubuntu 22.04.3"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "74.2.x86_64_linux",
+        "sh.brew.bottle.cpu.variant": "core2",
+        "sh.brew.bottle.digest": "2b881638861905a1a730cdd618966dfcb548685314d86addd1ad6d110ba88432",
+        "sh.brew.bottle.glibc.version": "2.35",
+        "sh.brew.bottle.size": "31835281",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.2.9-77-gda44787\",\"changed_files\":[\"bin/icu-config\",\"lib/icu/74.2/Makefile.inc\",\"lib/icu/74.2/pkgdata.inc\",\"lib/pkgconfig/icu-i18n.pc\",\"lib/pkgconfig/icu-io.pc\",\"lib/pkgconfig/icu-uc.pc\"],\"source_modified_time\":1703268527,\"stdlib\":\"libstdcxx\",\"compiler\":\"gcc-11\",\"runtime_dependencies\":[],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Linux\",\"os_version\":\"Ubuntu 22.04.3\",\"cpu_family\":\"broadwell\",\"glibc_version\":\"2.35\",\"oldest_cpu_family\":\"core2\"}}"
+      }
+    }
+  ],
+  "annotations": {
+    "com.github.package.type": "homebrew_bottle",
+    "org.opencontainers.image.created": "2024-02-22",
+    "org.opencontainers.image.description": "C/C++ and Java libraries for Unicode and globalization",
+    "org.opencontainers.image.documentation": "https://formulae.brew.sh/formula/icu4c",
+    "org.opencontainers.image.license": "ICU",
+    "org.opencontainers.image.ref.name": "74.2",
+    "org.opencontainers.image.revision": "1ffdb57f3b50b52797d14be1fe1f0b6f109b3ba3",
+    "org.opencontainers.image.source": "https://github.com/homebrew/homebrew-core/blob/1ffdb57f3b50b52797d14be1fe1f0b6f109b3ba3/Formula/i/icu4c.rb",
+    "org.opencontainers.image.title": "icu4c",
+    "org.opencontainers.image.url": "https://icu.unicode.org/home",
+    "org.opencontainers.image.vendor": "homebrew",
+    "org.opencontainers.image.version": "74.2"
+  }
+}

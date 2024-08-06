@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 2,
+  "manifests": [
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:ec2edcb845b48725fe132776f296039e3638736bd01206981bbc9531ce639cc5",
+      "size": 2002,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 12.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.22.5.arm64_monterey",
+        "sh.brew.bottle.digest": "9eab09dd6792c2dc69bb87faa9b21b206be2aae49bc1c69f06585601dcb2cef1",
+        "sh.brew.bottle.size": "103959646",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.3.8-23-gd1f5e30\",\"changed_files\":[],\"source_modified_time\":1719519072,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 12.7\",\"cpu_family\":\"dunno\",\"xcode\":\"14.2\",\"clt\":\"14.2.0.0.1.1668646533\",\"preferred_perl\":\"5.30\"}}",
+        "sh.brew.path_exec_files": "bin/go,bin/gofmt"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:be733056c3633cb2313fdd2f568aba75aa2b8dd1d1ce17de72c1dc739f54cd84",
+      "size": 1996,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 14.4"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.22.5.arm64_sonoma",
+        "sh.brew.bottle.digest": "555bf0e72c91ff434d4ab9e69c001cd998f6ce23fdddcac7013f94343d0defda",
+        "sh.brew.bottle.size": "103959654",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.3.8-23-gd1f5e30\",\"changed_files\":[],\"source_modified_time\":1719519072,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 14.4\",\"cpu_family\":\"dunno\",\"xcode\":\"15.3\",\"clt\":\"15.3.0.0.1.1708646388\",\"preferred_perl\":\"5.34\"}}",
+        "sh.brew.path_exec_files": "bin/go,bin/gofmt"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:f0a24f69d4c0887c60e6b48ddf7fd18fb01038d52d6a30e45fdaa6b8d45ab186",
+      "size": 1999,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 13.6"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.22.5.arm64_ventura",
+        "sh.brew.bottle.digest": "4ee396f802050dc2e02872e3db981ad3fb8708acc17be727833f80197a7ac68f",
+        "sh.brew.bottle.size": "103959642",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.3.8-23-gd1f5e30\",\"changed_files\":[],\"source_modified_time\":1719519072,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 13.6\",\"cpu_family\":\"dunno\",\"xcode\":\"15.2\",\"clt\":\"15.1.0.0.1.1700200546\",\"preferred_perl\":\"5.30\"}}",
+        "sh.brew.path_exec_files": "bin/go,bin/gofmt"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:e95378bd5e8d01d3e1db9273286e3d1fb68f3c275d25c2218507b886afe4b8ec",
+      "size": 2780,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 12.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.22.5.monterey",
+        "sh.brew.bottle.digest": "28697191446c69ab7360e114bf60c74d9e6acd3dabe68a8b4a45805fb588a66a",
+        "sh.brew.bottle.size": "107875283",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.3.8-23-gd1f5e30\",\"changed_files\":[\"libexec/src/crypto/internal/boring/build-boring.sh\",\"libexec/src/cmd/cgo/doc.go\",\"libexec/src/cmd/go/internal/cfg/cfg.go\",\"libexec/src/cmd/trace/v2/testdata/go122.test\",\"libexec/src/crypto/internal/boring/Dockerfile\",\"libexec/src/crypto/x509/root_bsd.go\",\"libexec/src/debug/dwarf/line_test.go\",\"libexec/src/internal/trace/v2/testdata/tests/go122-annotations-stress.test\",\"libexec/src/internal/trace/v2/testdata/tests/go122-annotations.test\",\"libexec/src/internal/trace/v2/testdata/tests/go122-gc-stress.test\",\"libexec/src/io/fs/example_test.go\",\"libexec/src/mime/type.go\",\"libexec/src/mime/type_dragonfly.go\",\"libexec/src/mime/type_freebsd.go\",\"libexec/src/mime/type_unix.go\",\"libexec/src/net/http/cgi/host.go\",\"libexec/src/path/filepath/example_unix_test.go\"],\"source_modified_time\":1719519072,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 12.7\",\"cpu_family\":\"penryn\",\"xcode\":\"14.2\",\"clt\":\"14.2.0.0.1.1668646533\",\"preferred_perl\":\"5.30\"}}",
+        "sh.brew.path_exec_files": "bin/go,bin/gofmt"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:de6c78d242a5e66afb2b2934bfae55c3981503307e28846f30bdb97d0193fbdb",
+      "size": 2774,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 14.4"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.22.5.sonoma",
+        "sh.brew.bottle.digest": "9cc778766f8a1b377744f0a6f11c4dbe106a3cfbb7fd18a2a117f1bb5c4e253a",
+        "sh.brew.bottle.size": "107875299",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.3.8-23-gd1f5e30\",\"changed_files\":[\"libexec/src/crypto/internal/boring/build-boring.sh\",\"libexec/src/cmd/cgo/doc.go\",\"libexec/src/cmd/go/internal/cfg/cfg.go\",\"libexec/src/cmd/trace/v2/testdata/go122.test\",\"libexec/src/crypto/internal/boring/Dockerfile\",\"libexec/src/crypto/x509/root_bsd.go\",\"libexec/src/debug/dwarf/line_test.go\",\"libexec/src/internal/trace/v2/testdata/tests/go122-annotations-stress.test\",\"libexec/src/internal/trace/v2/testdata/tests/go122-annotations.test\",\"libexec/src/internal/trace/v2/testdata/tests/go122-gc-stress.test\",\"libexec/src/io/fs/example_test.go\",\"libexec/src/mime/type.go\",\"libexec/src/mime/type_dragonfly.go\",\"libexec/src/mime/type_freebsd.go\",\"libexec/src/mime/type_unix.go\",\"libexec/src/net/http/cgi/host.go\",\"libexec/src/path/filepath/example_unix_test.go\"],\"source_modified_time\":1719519072,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 14.4\",\"cpu_family\":\"penryn\",\"xcode\":\"15.3\",\"clt\":\"15.3.0.0.1.1708646388\",\"preferred_perl\":\"5.34\"}}",
+        "sh.brew.path_exec_files": "bin/go,bin/gofmt"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:de6e05b1756354c5938e4b8ed54ff4901903ba970c20a8633177140c6307bea0",
+      "size": 2777,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 13.6"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.22.5.ventura",
+        "sh.brew.bottle.digest": "96559e9f4f553b2c766c6e1b8393cd84cb8b5276f0c87fac46cd5944ca96ee32",
+        "sh.brew.bottle.size": "107875319",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.3.8-23-gd1f5e30\",\"changed_files\":[\"libexec/src/crypto/internal/boring/build-boring.sh\",\"libexec/src/cmd/cgo/doc.go\",\"libexec/src/cmd/go/internal/cfg/cfg.go\",\"libexec/src/cmd/trace/v2/testdata/go122.test\",\"libexec/src/crypto/internal/boring/Dockerfile\",\"libexec/src/crypto/x509/root_bsd.go\",\"libexec/src/debug/dwarf/line_test.go\",\"libexec/src/internal/trace/v2/testdata/tests/go122-annotations-stress.test\",\"libexec/src/internal/trace/v2/testdata/tests/go122-annotations.test\",\"libexec/src/internal/trace/v2/testdata/tests/go122-gc-stress.test\",\"libexec/src/io/fs/example_test.go\",\"libexec/src/mime/type.go\",\"libexec/src/mime/type_dragonfly.go\",\"libexec/src/mime/type_freebsd.go\",\"libexec/src/mime/type_unix.go\",\"libexec/src/net/http/cgi/host.go\",\"libexec/src/path/filepath/example_unix_test.go\"],\"source_modified_time\":1719519072,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 13.6\",\"cpu_family\":\"penryn\",\"xcode\":\"15.2\",\"clt\":\"15.1.0.0.1.1700200546\",\"preferred_perl\":\"5.30\"}}",
+        "sh.brew.path_exec_files": "bin/go,bin/gofmt"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:0ad762118318a8ea6b81f8ac0d0f834785a9c874e5025f47581ead51928a5301",
+      "size": 2062,
+      "platform": {
+        "architecture": "amd64",
+        "os": "linux",
+        "os.version": "Ubuntu 22.04.4"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.22.5.x86_64_linux",
+        "sh.brew.bottle.cpu.variant": "core2",
+        "sh.brew.bottle.digest": "f6705f2dc95a14d987f5a059b016a9e7d7ae74952bec49e1885c39cfc14d4b78",
+        "sh.brew.bottle.glibc.version": "2.35",
+        "sh.brew.bottle.size": "108731659",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.3.8-23-gd1f5e30\",\"changed_files\":[],\"source_modified_time\":1719519072,\"compiler\":\"gcc-11\",\"runtime_dependencies\":[],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Linux\",\"os_version\":\"Ubuntu 22.04.4\",\"cpu_family\":\"zen3\",\"glibc_version\":\"2.35\",\"oldest_cpu_family\":\"core2\"}}",
+        "sh.brew.path_exec_files": "bin/go,bin/gofmt"
+      }
+    }
+  ],
+  "annotations": {
+    "com.github.package.type": "homebrew_bottle",
+    "org.opencontainers.image.created": "2024-07-02",
+    "org.opencontainers.image.description": "Open source programming language to build simple/reliable/efficient software",
+    "org.opencontainers.image.documentation": "https://formulae.brew.sh/formula/go",
+    "org.opencontainers.image.license": "BSD-3-Clause",
+    "org.opencontainers.image.ref.name": "1.22.5",
+    "org.opencontainers.image.revision": "c99ce060ebd0828c66e0dd4e2188703d84308c83",
+    "org.opencontainers.image.source": "https://github.com/homebrew/homebrew-core/blob/c99ce060ebd0828c66e0dd4e2188703d84308c83/Formula/g/go.rb",
+    "org.opencontainers.image.title": "go",
+    "org.opencontainers.image.url": "https://go.dev/",
+    "org.opencontainers.image.vendor": "homebrew",
+    "org.opencontainers.image.version": "1.22.5"
+  }
+}

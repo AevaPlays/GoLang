@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 2,
+  "manifests": [
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:bdeaa03ba0b95bd96245a4fe4abf4c3a0c1d72b13d1812c0a4c9e6367ef38b33",
+      "size": 2810,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 12.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "2.40.2.arm64_monterey.1",
+        "sh.brew.bottle.digest": "4b0c25db0dcd8f13e1d881b7ecf5eb80ebd53453b56fd0c096a2745b97c90d42",
+        "sh.brew.bottle.size": "5255610",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.3.9-265-g75e77db\",\"changed_files\":[\"lib/pkgconfig/blkid.pc\",\"lib/pkgconfig/fdisk.pc\",\"lib/pkgconfig/smartcols.pc\",\"lib/pkgconfig/uuid.pc\"],\"source_modified_time\":1720080203,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"gettext\",\"version\":\"0.22.5\",\"revision\":0,\"pkg_version\":\"0.22.5\",\"declared_directly\":true}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 12.7\",\"cpu_family\":\"dunno\",\"xcode\":\"14.2\",\"clt\":\"14.2.0.0.1.1668646533\",\"preferred_perl\":\"5.30\"}}",
+        "sh.brew.path_exec_files": "bin/hardlink,bin/scriptreplay,bin/colcrt,bin/hexdump,bin/mesg,bin/logger,bin/renice,bin/setpgid,bin/namei,bin/getopt,bin/isosize,bin/colrm,bin/uuidparse,bin/setsid,bin/column,bin/mcookie,bin/cal,bin/rev,bin/ul,bin/rename,bin/flock,bin/whereis,bin/uuidgen,bin/look,sbin/mkfs.bfs,sbin/fdisk,sbin/cfdisk,sbin/fsck.minix,sbin/swaplabel,sbin/wipefs,sbin/mkfs.cramfs,sbin/mkfs,sbin/mkfs.minix,sbin/sfdisk,sbin/findfs,sbin/fsck.cramfs,sbin/nologin,sbin/mkswap,sbin/blkid"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:4d131d624c8d962f868698bb9e71b07c5ce23742070cf6fa347f20e8c89e8b5b",
+      "size": 2804,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 14.4"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "2.40.2.arm64_sonoma.1",
+        "sh.brew.bottle.digest": "ae2f7c6c2a844f8cbd3522f85e51cb929d03a8c9eed9a66d14a81b2632f9dcb4",
+        "sh.brew.bottle.size": "5234779",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.3.9-265-g75e77db\",\"changed_files\":[\"lib/pkgconfig/blkid.pc\",\"lib/pkgconfig/fdisk.pc\",\"lib/pkgconfig/smartcols.pc\",\"lib/pkgconfig/uuid.pc\"],\"source_modified_time\":1720080203,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"gettext\",\"version\":\"0.22.5\",\"revision\":0,\"pkg_version\":\"0.22.5\",\"declared_directly\":true}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 14.4\",\"cpu_family\":\"dunno\",\"xcode\":\"15.3\",\"clt\":\"15.3.0.0.1.1708646388\",\"preferred_perl\":\"5.34\"}}",
+        "sh.brew.path_exec_files": "bin/hardlink,bin/scriptreplay,bin/colcrt,bin/hexdump,bin/mesg,bin/logger,bin/renice,bin/setpgid,bin/namei,bin/getopt,bin/isosize,bin/colrm,bin/uuidparse,bin/setsid,bin/column,bin/mcookie,bin/cal,bin/rev,bin/ul,bin/rename,bin/flock,bin/whereis,bin/uuidgen,bin/look,sbin/mkfs.bfs,sbin/fdisk,sbin/cfdisk,sbin/fsck.minix,sbin/swaplabel,sbin/wipefs,sbin/mkfs.cramfs,sbin/mkfs,sbin/mkfs.minix,sbin/sfdisk,sbin/findfs,sbin/fsck.cramfs,sbin/nologin,sbin/mkswap,sbin/blkid"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:f16ab2e114d9b51ccca12744f3dcb9198e81491c5ae404625fc353e338603b6a",
+      "size": 2807,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 13.6"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "2.40.2.arm64_ventura.1",
+        "sh.brew.bottle.digest": "b933894463178a94495ced95268b2d66ccdc0c9e2e408b7fdc4b5a36016f228a",
+        "sh.brew.bottle.size": "5234864",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.3.9-265-g75e77db\",\"changed_files\":[\"lib/pkgconfig/blkid.pc\",\"lib/pkgconfig/fdisk.pc\",\"lib/pkgconfig/smartcols.pc\",\"lib/pkgconfig/uuid.pc\"],\"source_modified_time\":1720080203,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"gettext\",\"version\":\"0.22.5\",\"revision\":0,\"pkg_version\":\"0.22.5\",\"declared_directly\":true}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 13.6\",\"cpu_family\":\"dunno\",\"xcode\":\"15.2\",\"clt\":\"15.1.0.0.1.1700200546\",\"preferred_perl\":\"5.30\"}}",
+        "sh.brew.path_exec_files": "bin/hardlink,bin/scriptreplay,bin/colcrt,bin/hexdump,bin/mesg,bin/logger,bin/renice,bin/setpgid,bin/namei,bin/getopt,bin/isosize,bin/colrm,bin/uuidparse,bin/setsid,bin/column,bin/mcookie,bin/cal,bin/rev,bin/ul,bin/rename,bin/flock,bin/whereis,bin/uuidgen,bin/look,sbin/mkfs.bfs,sbin/fdisk,sbin/cfdisk,sbin/fsck.minix,sbin/swaplabel,sbin/wipefs,sbin/mkfs.cramfs,sbin/mkfs,sbin/mkfs.minix,sbin/sfdisk,sbin/findfs,sbin/fsck.cramfs,sbin/nologin,sbin/mkswap,sbin/blkid"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:6a67534b204801dbfc920b07e730e25d8f365b83db6ccec7a57713c5e5855898",
+      "size": 2803,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 12.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "2.40.2.monterey.1",
+        "sh.brew.bottle.digest": "1fed3dce8f5487a95fab00de380f3ff3320a43b94ad9949a102466bb6fbc3bbd",
+        "sh.brew.bottle.size": "5200878",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.3.9-265-g75e77db\",\"changed_files\":[\"NEWS\",\"lib/pkgconfig/blkid.pc\",\"lib/pkgconfig/fdisk.pc\",\"lib/pkgconfig/smartcols.pc\",\"lib/pkgconfig/uuid.pc\"],\"source_modified_time\":1720080203,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"gettext\",\"version\":\"0.22.5\",\"revision\":0,\"pkg_version\":\"0.22.5\",\"declared_directly\":true}],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 12.7\",\"cpu_family\":\"penryn\",\"xcode\":\"14.2\",\"clt\":\"14.2.0.0.1.1668646533\",\"preferred_perl\":\"5.30\"}}",
+        "sh.brew.path_exec_files": "bin/hardlink,bin/scriptreplay,bin/colcrt,bin/hexdump,bin/mesg,bin/logger,bin/renice,bin/setpgid,bin/namei,bin/getopt,bin/isosize,bin/colrm,bin/uuidparse,bin/setsid,bin/column,bin/mcookie,bin/cal,bin/rev,bin/ul,bin/rename,bin/flock,bin/whereis,bin/uuidgen,bin/look,sbin/mkfs.bfs,sbin/fdisk,sbin/cfdisk,sbin/fsck.minix,sbin/swaplabel,sbin/wipefs,sbin/mkfs.cramfs,sbin/mkfs,sbin/mkfs.minix,sbin/sfdisk,sbin/findfs,sbin/fsck.cramfs,sbin/nologin,sbin/mkswap,sbin/blkid"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:b7be7670d4492ee28e9954ed0c4896c4379031bff729884e8d8273ae106d2099",
+      "size": 2797,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 14.4"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "2.40.2.sonoma.1",
+        "sh.brew.bottle.digest": "ad20c2beac16f7d241569f93d0edd5b19f0bb2fafd62c227747ea20d9f615892",
+        "sh.brew.bottle.size": "5147651",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.3.9-265-g75e77db\",\"changed_files\":[\"NEWS\",\"lib/pkgconfig/blkid.pc\",\"lib/pkgconfig/fdisk.pc\",\"lib/pkgconfig/smartcols.pc\",\"lib/pkgconfig/uuid.pc\"],\"source_modified_time\":1720080203,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"gettext\",\"version\":\"0.22.5\",\"revision\":0,\"pkg_version\":\"0.22.5\",\"declared_directly\":true}],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 14.4\",\"cpu_family\":\"penryn\",\"xcode\":\"15.3\",\"clt\":\"15.3.0.0.1.1708646388\",\"preferred_perl\":\"5.34\"}}",
+        "sh.brew.path_exec_files": "bin/hardlink,bin/scriptreplay,bin/colcrt,bin/hexdump,bin/mesg,bin/logger,bin/renice,bin/setpgid,bin/namei,bin/getopt,bin/isosize,bin/colrm,bin/uuidparse,bin/setsid,bin/column,bin/mcookie,bin/cal,bin/rev,bin/ul,bin/rename,bin/flock,bin/whereis,bin/uuidgen,bin/look,sbin/mkfs.bfs,sbin/fdisk,sbin/cfdisk,sbin/fsck.minix,sbin/swaplabel,sbin/wipefs,sbin/mkfs.cramfs,sbin/mkfs,sbin/mkfs.minix,sbin/sfdisk,sbin/findfs,sbin/fsck.cramfs,sbin/nologin,sbin/mkswap,sbin/blkid"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:7bef9cd4def1f9a97a11e297426bde8bd684abd90aedfb492a719f58adfb8892",
+      "size": 2800,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 13.6"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "2.40.2.ventura.1",
+        "sh.brew.bottle.digest": "0b62fc43806131f0b9f96916b0887ad85ae47db2418386721fc3da6d3f49dec7",
+        "sh.brew.bottle.size": "5174535",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.3.9-265-g75e77db\",\"changed_files\":[\"NEWS\",\"lib/pkgconfig/blkid.pc\",\"lib/pkgconfig/fdisk.pc\",\"lib/pkgconfig/smartcols.pc\",\"lib/pkgconfig/uuid.pc\"],\"source_modified_time\":1720080203,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"gettext\",\"version\":\"0.22.5\",\"revision\":0,\"pkg_version\":\"0.22.5\",\"declared_directly\":true}],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 13.6\",\"cpu_family\":\"penryn\",\"xcode\":\"15.2\",\"clt\":\"15.1.0.0.1.1700200546\",\"preferred_perl\":\"5.30\"}}",
+        "sh.brew.path_exec_files": "bin/hardlink,bin/scriptreplay,bin/colcrt,bin/hexdump,bin/mesg,bin/logger,bin/renice,bin/setpgid,bin/namei,bin/getopt,bin/isosize,bin/colrm,bin/uuidparse,bin/setsid,bin/column,bin/mcookie,bin/cal,bin/rev,bin/ul,bin/rename,bin/flock,bin/whereis,bin/uuidgen,bin/look,sbin/mkfs.bfs,sbin/fdisk,sbin/cfdisk,sbin/fsck.minix,sbin/swaplabel,sbin/wipefs,sbin/mkfs.cramfs,sbin/mkfs,sbin/mkfs.minix,sbin/sfdisk,sbin/findfs,sbin/fsck.cramfs,sbin/nologin,sbin/mkswap,sbin/blkid"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:5f3a511f022c9155e703b505a3118b02f67e5971dc2247fb7756b3761821c259",
+      "size": 4341,
+      "platform": {
+        "architecture": "amd64",
+        "os": "linux",
+        "os.version": "Ubuntu 22.04.4"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "2.40.2.x86_64_linux.1",
+        "sh.brew.bottle.cpu.variant": "core2",
+        "sh.brew.bottle.digest": "773c91eea7c86a3a5a18ae1b43a43c9346b190ccf7640bb811e4cadb77a42874",
+        "sh.brew.bottle.glibc.version": "2.35",
+        "sh.brew.bottle.size": "8755126",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.3.9-265-g75e77db\",\"changed_files\":[\"lib/pkgconfig/blkid.pc\",\"lib/pkgconfig/fdisk.pc\",\"lib/pkgconfig/lastlog2.pc\",\"lib/pkgconfig/mount.pc\",\"lib/pkgconfig/smartcols.pc\",\"lib/pkgconfig/uuid.pc\"],\"source_modified_time\":1720080203,\"compiler\":\"gcc-11\",\"runtime_dependencies\":[{\"full_name\":\"libxcrypt\",\"version\":\"4.4.36\",\"revision\":0,\"pkg_version\":\"4.4.36\",\"declared_directly\":true},{\"full_name\":\"ncurses\",\"version\":\"6.5\",\"revision\":0,\"pkg_version\":\"6.5\",\"declared_directly\":true},{\"full_name\":\"readline\",\"version\":\"8.2.10\",\"revision\":0,\"pkg_version\":\"8.2.10\",\"declared_directly\":true},{\"full_name\":\"zlib\",\"version\":\"1.3.1\",\"revision\":0,\"pkg_version\":\"1.3.1\",\"declared_directly\":true},{\"full_name\":\"sqlite\",\"version\":\"3.46.0\",\"revision\":0,\"pkg_version\":\"3.46.0\",\"declared_directly\":true}],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Linux\",\"os_version\":\"Ubuntu 22.04.4\",\"cpu_family\":\"zen3\",\"glibc_version\":\"2.35\",\"oldest_cpu_family\":\"core2\"}}",
+        "sh.brew.path_exec_files": "bin/lastb,bin/irqtop,bin/scriptreplay,bin/eject,bin/setpgid,bin/ipcmk,bin/ipcs,bin/lsfd,bin/ionice,bin/logger,bin/fadvise,bin/mountpoint,bin/fincore,bin/namei,bin/col,bin/x86_64,bin/i386,bin/setarch,bin/script,bin/rev,bin/setsid,bin/look,bin/enosys,bin/ul,bin/fallocate,bin/renice,bin/hexdump,bin/exch,bin/choom,bin/lastlog2,bin/lslogins,bin/lslocks,bin/mesg,bin/uuidparse,bin/uclampset,bin/getopt,bin/scriptlive,bin/utmpdump,bin/last,bin/wall,bin/pipesz,bin/taskset,bin/mount,bin/lsmem,bin/wdctl,bin/hardlink,bin/linux64,bin/lsirq,bin/uuidgen,bin/nsenter,bin/setterm,bin/lscpu,bin/unshare,bin/mcookie,bin/linux32,bin/chrt,bin/lsblk,bin/flock,bin/ipcrm,bin/rename,bin/column,bin/uname26,bin/dmesg,bin/colrm,bin/lsipc,bin/waitpid,bin/lsns,bin/whereis,bin/cal,bin/isosize,bin/more,bin/umount,bin/prlimit,bin/lsclocks,bin/findmnt,bin/colcrt,bin/chmem,sbin/rtcwake,sbin/mkfs,sbin/blkdiscard,sbin/readprofile,sbin/fsck.minix,sbin/mkfs.cramfs,sbin/ctrlaltdel,sbin/mkfs.minix,sbin/resizepart,sbin/delpart,sbin/cfdisk,sbin/ldattach,sbin/switch_root,sbin/swapon,sbin/fsfreeze,sbin/sfdisk,sbin/blkpr,sbin/findfs,sbin/swaplabel,sbin/uuidd,sbin/agetty,sbin/zramctl,sbin/addpart,sbin/swapoff,sbin/fsck,sbin/blkid,sbin/fdisk,sbin/mkswap,sbin/rfkill,sbin/fsck.cramfs,sbin/wipefs,sbin/partx,sbin/sulogin,sbin/mkfs.bfs,sbin/hwclock,sbin/chcpu,sbin/blockdev,sbin/fstrim,sbin/pivot_root,sbin/nologin,sbin/losetup,sbin/blkzone"
+      }
+    }
+  ],
+  "annotations": {
+    "com.github.package.type": "homebrew_bottle",
+    "org.opencontainers.image.created": "2024-07-16",
+    "org.opencontainers.image.description": "Collection of Linux utilities",
+    "org.opencontainers.image.documentation": "https://formulae.brew.sh/formula/util-linux",
+    "org.opencontainers.image.license": "BSD-3-Clause and BSD-4-Clause-UC and GPL-2.0-only and GPL-2.0-or-later and GPL-3.0-or-later and LGPL-2.1-or-later and Public Domain",
+    "org.opencontainers.image.ref.name": "2.40.2-1",
+    "org.opencontainers.image.revision": "0431f0d0b6d530f78b98ceea71e059d869aa0bb5",
+    "org.opencontainers.image.source": "https://github.com/homebrew/homebrew-core/blob/0431f0d0b6d530f78b98ceea71e059d869aa0bb5/Formula/u/util-linux.rb",
+    "org.opencontainers.image.title": "util-linux",
+    "org.opencontainers.image.url": "https://github.com/util-linux/util-linux",
+    "org.opencontainers.image.vendor": "homebrew",
+    "org.opencontainers.image.version": "2.40.2"
+  }
+}

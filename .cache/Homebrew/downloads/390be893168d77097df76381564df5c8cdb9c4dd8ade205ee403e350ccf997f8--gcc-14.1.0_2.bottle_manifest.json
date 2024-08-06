@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 2,
+  "manifests": [
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:b38919bb2fddbbd224c4fc69a9941a5154c72095da51df79b674c7feb377afc0",
+      "size": 3455,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 12.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "14.1.0_2.arm64_monterey",
+        "sh.brew.bottle.digest": "9892be5aca16cc3af27d9a880887a06692c30e42b265ef8756e8440c2d9d3cb1",
+        "sh.brew.bottle.size": "162894928",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.3.9-68-g868c3dc\",\"changed_files\":[\"libexec/gcc/aarch64-apple-darwin21/14/install-tools/mkheaders\",\"lib/gcc/current/gcc/aarch64-apple-darwin21/14/plugin/include/configargs.h\",\"lib/gcc/current/libstdc++.6.dylib-gdb.py\"],\"source_modified_time\":1715066438,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"gmp\",\"version\":\"6.3.0\",\"revision\":0,\"pkg_version\":\"6.3.0\",\"declared_directly\":true},{\"full_name\":\"isl\",\"version\":\"0.26\",\"revision\":0,\"pkg_version\":\"0.26\",\"declared_directly\":true},{\"full_name\":\"mpfr\",\"version\":\"4.2.1\",\"revision\":0,\"pkg_version\":\"4.2.1\",\"declared_directly\":true},{\"full_name\":\"libmpc\",\"version\":\"1.3.1\",\"revision\":0,\"pkg_version\":\"1.3.1\",\"declared_directly\":true},{\"full_name\":\"lz4\",\"version\":\"1.9.4\",\"revision\":0,\"pkg_version\":\"1.9.4\",\"declared_directly\":false},{\"full_name\":\"xz\",\"version\":\"5.4.6\",\"revision\":0,\"pkg_version\":\"5.4.6\",\"declared_directly\":false},{\"full_name\":\"zstd\",\"version\":\"1.5.6\",\"revision\":0,\"pkg_version\":\"1.5.6\",\"declared_directly\":true}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 12.7\",\"cpu_family\":\"dunno\",\"xcode\":\"14.2\",\"clt\":\"14.2.0.0.1.1668646533\",\"preferred_perl\":\"5.30\"}}",
+        "sh.brew.path_exec_files": "bin/gm2,bin/aarch64-apple-darwin21-gcc-ar-14,bin/gcc-14,bin/aarch64-apple-darwin21-gcc-ranlib-14,bin/aarch64-apple-darwin21-gcc-nm-14,bin/gcc-nm-14,bin/gfortran,bin/gm2-14,bin/g++-14,bin/gcc-ar-14,bin/gcov-14,bin/aarch64-apple-darwin21-g++-14,bin/aarch64-apple-darwin21-gm2-14,bin/aarch64-apple-darwin21-gcc-14,bin/aarch64-apple-darwin21-gfortran-14,bin/lto-dump-14,bin/gcc-ranlib-14,bin/gcov-dump-14,bin/gfortran-14,bin/c++-14,bin/gcov-tool-14,bin/cpp-14,bin/aarch64-apple-darwin21-c++-14"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:69b8e8075356924451cbbc6ae883e7634882562e7fc5644ad4072f2e104b0385",
+      "size": 3449,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 14.4"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "14.1.0_2.arm64_sonoma",
+        "sh.brew.bottle.digest": "e1227afa804f5ee85190d5535a0a0fe73c58b1eab5237587eff70ab1b9ca9e5f",
+        "sh.brew.bottle.size": "159125012",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.3.9-68-g868c3dc\",\"changed_files\":[\"libexec/gcc/aarch64-apple-darwin23/14/install-tools/mkheaders\",\"lib/gcc/current/gcc/aarch64-apple-darwin23/14/plugin/include/configargs.h\",\"lib/gcc/current/libstdc++.6.dylib-gdb.py\"],\"source_modified_time\":1715066438,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"gmp\",\"version\":\"6.3.0\",\"revision\":0,\"pkg_version\":\"6.3.0\",\"declared_directly\":true},{\"full_name\":\"isl\",\"version\":\"0.26\",\"revision\":0,\"pkg_version\":\"0.26\",\"declared_directly\":true},{\"full_name\":\"mpfr\",\"version\":\"4.2.1\",\"revision\":0,\"pkg_version\":\"4.2.1\",\"declared_directly\":true},{\"full_name\":\"libmpc\",\"version\":\"1.3.1\",\"revision\":0,\"pkg_version\":\"1.3.1\",\"declared_directly\":true},{\"full_name\":\"lz4\",\"version\":\"1.9.4\",\"revision\":0,\"pkg_version\":\"1.9.4\",\"declared_directly\":false},{\"full_name\":\"xz\",\"version\":\"5.4.6\",\"revision\":0,\"pkg_version\":\"5.4.6\",\"declared_directly\":false},{\"full_name\":\"zstd\",\"version\":\"1.5.6\",\"revision\":0,\"pkg_version\":\"1.5.6\",\"declared_directly\":true}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 14.4\",\"cpu_family\":\"dunno\",\"xcode\":\"15.3\",\"clt\":\"15.3.0.0.1.1708646388\",\"preferred_perl\":\"5.34\"}}",
+        "sh.brew.path_exec_files": "bin/gm2,bin/gcc-14,bin/gcc-nm-14,bin/gfortran,bin/gm2-14,bin/g++-14,bin/gcc-ar-14,bin/gcov-14,bin/aarch64-apple-darwin23-gcc-14,bin/aarch64-apple-darwin23-gm2-14,bin/aarch64-apple-darwin23-g++-14,bin/aarch64-apple-darwin23-gcc-ar-14,bin/lto-dump-14,bin/gcc-ranlib-14,bin/aarch64-apple-darwin23-gcc-nm-14,bin/gcov-dump-14,bin/gfortran-14,bin/c++-14,bin/aarch64-apple-darwin23-gfortran-14,bin/gcov-tool-14,bin/aarch64-apple-darwin23-gcc-ranlib-14,bin/cpp-14,bin/aarch64-apple-darwin23-c++-14"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:38cf4d30d0fcd2435c4e783d7b28f6853ad859173ba6a98f9bc6e6d28f8d696e",
+      "size": 3452,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 13.6"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "14.1.0_2.arm64_ventura",
+        "sh.brew.bottle.digest": "3f8ed3e421ef22d01d17ffc2cdb5c1cb76ca282965f8856df57adb4f500fc749",
+        "sh.brew.bottle.size": "159127267",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.3.9-68-g868c3dc\",\"changed_files\":[\"libexec/gcc/aarch64-apple-darwin22/14/install-tools/mkheaders\",\"lib/gcc/current/gcc/aarch64-apple-darwin22/14/plugin/include/configargs.h\",\"lib/gcc/current/libstdc++.6.dylib-gdb.py\"],\"source_modified_time\":1715066438,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"gmp\",\"version\":\"6.3.0\",\"revision\":0,\"pkg_version\":\"6.3.0\",\"declared_directly\":true},{\"full_name\":\"isl\",\"version\":\"0.26\",\"revision\":0,\"pkg_version\":\"0.26\",\"declared_directly\":true},{\"full_name\":\"mpfr\",\"version\":\"4.2.1\",\"revision\":0,\"pkg_version\":\"4.2.1\",\"declared_directly\":true},{\"full_name\":\"libmpc\",\"version\":\"1.3.1\",\"revision\":0,\"pkg_version\":\"1.3.1\",\"declared_directly\":true},{\"full_name\":\"lz4\",\"version\":\"1.9.4\",\"revision\":0,\"pkg_version\":\"1.9.4\",\"declared_directly\":false},{\"full_name\":\"xz\",\"version\":\"5.4.6\",\"revision\":0,\"pkg_version\":\"5.4.6\",\"declared_directly\":false},{\"full_name\":\"zstd\",\"version\":\"1.5.6\",\"revision\":0,\"pkg_version\":\"1.5.6\",\"declared_directly\":true}],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 13.6\",\"cpu_family\":\"dunno\",\"xcode\":\"15.2\",\"clt\":\"15.1.0.0.1.1700200546\",\"preferred_perl\":\"5.30\"}}",
+        "sh.brew.path_exec_files": "bin/gm2,bin/aarch64-apple-darwin22-gfortran-14,bin/gcc-14,bin/aarch64-apple-darwin22-gcc-ranlib-14,bin/gcc-nm-14,bin/gfortran,bin/gm2-14,bin/g++-14,bin/gcc-ar-14,bin/gcov-14,bin/aarch64-apple-darwin22-c++-14,bin/lto-dump-14,bin/gcc-ranlib-14,bin/gcov-dump-14,bin/gfortran-14,bin/c++-14,bin/aarch64-apple-darwin22-gcc-ar-14,bin/gcov-tool-14,bin/cpp-14,bin/aarch64-apple-darwin22-gcc-14,bin/aarch64-apple-darwin22-gcc-nm-14,bin/aarch64-apple-darwin22-g++-14,bin/aarch64-apple-darwin22-gm2-14"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:d048efc24e469bef680a64bcdb4295d04eb598e5e09f3a3afca6b58bba99d1eb",
+      "size": 3520,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 12.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "14.1.0_2.monterey",
+        "sh.brew.bottle.digest": "b096ff8885dd151beedede482b30ef69e18782942e95acd9f44fe2894c83cf08",
+        "sh.brew.bottle.size": "170022967",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.3.9-68-g868c3dc\",\"changed_files\":[\"libexec/gcc/x86_64-apple-darwin21/14/install-tools/mkheaders\",\"ChangeLog\",\"lib/gcc/current/gcc/x86_64-apple-darwin21/14/plugin/include/configargs.h\",\"lib/gcc/current/gcc/x86_64-apple-darwin21/14/plugin/include/diagnostic.h\",\"lib/gcc/current/libstdc++.6.dylib-gdb.py\"],\"source_modified_time\":1715066438,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"gmp\",\"version\":\"6.3.0\",\"revision\":0,\"pkg_version\":\"6.3.0\",\"declared_directly\":true},{\"full_name\":\"isl\",\"version\":\"0.26\",\"revision\":0,\"pkg_version\":\"0.26\",\"declared_directly\":true},{\"full_name\":\"mpfr\",\"version\":\"4.2.1\",\"revision\":0,\"pkg_version\":\"4.2.1\",\"declared_directly\":true},{\"full_name\":\"libmpc\",\"version\":\"1.3.1\",\"revision\":0,\"pkg_version\":\"1.3.1\",\"declared_directly\":true},{\"full_name\":\"lz4\",\"version\":\"1.9.4\",\"revision\":0,\"pkg_version\":\"1.9.4\",\"declared_directly\":false},{\"full_name\":\"xz\",\"version\":\"5.4.6\",\"revision\":0,\"pkg_version\":\"5.4.6\",\"declared_directly\":false},{\"full_name\":\"zstd\",\"version\":\"1.5.6\",\"revision\":0,\"pkg_version\":\"1.5.6\",\"declared_directly\":true}],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 12.7\",\"cpu_family\":\"penryn\",\"xcode\":\"14.2\",\"clt\":\"14.2.0.0.1.1668646533\",\"preferred_perl\":\"5.30\"}}",
+        "sh.brew.path_exec_files": "bin/x86_64-apple-darwin21-gfortran-14,bin/gm2,bin/gcc-14,bin/gcc-nm-14,bin/gfortran,bin/gm2-14,bin/g++-14,bin/gcc-ar-14,bin/gcov-14,bin/x86_64-apple-darwin21-gcc-14,bin/x86_64-apple-darwin21-gm2-14,bin/x86_64-apple-darwin21-gcc-ranlib-14,bin/x86_64-apple-darwin21-g++-14,bin/lto-dump-14,bin/gcc-ranlib-14,bin/gcov-dump-14,bin/gfortran-14,bin/c++-14,bin/gcov-tool-14,bin/cpp-14,bin/x86_64-apple-darwin21-c++-14,bin/x86_64-apple-darwin21-gcc-nm-14,bin/x86_64-apple-darwin21-gcc-ar-14"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:35a1d7345a802e5217b1b4ff08af1950d6f1ba589d81e642146d020788698f9b",
+      "size": 3514,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 14.4"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "14.1.0_2.sonoma",
+        "sh.brew.bottle.digest": "716e2a7c8c1d730545cb2e4ac1672d352b5fabf27b047516910332dfc40d3236",
+        "sh.brew.bottle.size": "165766031",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.3.9-68-g868c3dc\",\"changed_files\":[\"libexec/gcc/x86_64-apple-darwin23/14/install-tools/mkheaders\",\"ChangeLog\",\"lib/gcc/current/gcc/x86_64-apple-darwin23/14/plugin/include/configargs.h\",\"lib/gcc/current/gcc/x86_64-apple-darwin23/14/plugin/include/diagnostic.h\",\"lib/gcc/current/libstdc++.6.dylib-gdb.py\"],\"source_modified_time\":1715066438,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"gmp\",\"version\":\"6.3.0\",\"revision\":0,\"pkg_version\":\"6.3.0\",\"declared_directly\":true},{\"full_name\":\"isl\",\"version\":\"0.26\",\"revision\":0,\"pkg_version\":\"0.26\",\"declared_directly\":true},{\"full_name\":\"mpfr\",\"version\":\"4.2.1\",\"revision\":0,\"pkg_version\":\"4.2.1\",\"declared_directly\":true},{\"full_name\":\"libmpc\",\"version\":\"1.3.1\",\"revision\":0,\"pkg_version\":\"1.3.1\",\"declared_directly\":true},{\"full_name\":\"lz4\",\"version\":\"1.9.4\",\"revision\":0,\"pkg_version\":\"1.9.4\",\"declared_directly\":false},{\"full_name\":\"xz\",\"version\":\"5.4.6\",\"revision\":0,\"pkg_version\":\"5.4.6\",\"declared_directly\":false},{\"full_name\":\"zstd\",\"version\":\"1.5.6\",\"revision\":0,\"pkg_version\":\"1.5.6\",\"declared_directly\":true}],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 14.4\",\"cpu_family\":\"penryn\",\"xcode\":\"15.3\",\"clt\":\"15.3.0.0.1.1708646388\",\"preferred_perl\":\"5.34\"}}",
+        "sh.brew.path_exec_files": "bin/gm2,bin/gcc-14,bin/gcc-nm-14,bin/gfortran,bin/gm2-14,bin/g++-14,bin/gcc-ar-14,bin/gcov-14,bin/x86_64-apple-darwin23-g++-14,bin/x86_64-apple-darwin23-gm2-14,bin/x86_64-apple-darwin23-gcc-nm-14,bin/x86_64-apple-darwin23-gcc-14,bin/x86_64-apple-darwin23-gcc-ar-14,bin/lto-dump-14,bin/gcc-ranlib-14,bin/gcov-dump-14,bin/gfortran-14,bin/c++-14,bin/x86_64-apple-darwin23-gcc-ranlib-14,bin/x86_64-apple-darwin23-gfortran-14,bin/gcov-tool-14,bin/x86_64-apple-darwin23-c++-14,bin/cpp-14"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:48097c39fd6c8e7fbc2cff1606bc1d041b9f4df5f45b7db1b93b2c76dc7750a9",
+      "size": 3517,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 13.6"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "14.1.0_2.ventura",
+        "sh.brew.bottle.digest": "5232770600bcf29aa29c975e15e2507ddbb2fbc659c23df8082b7d7b638a164f",
+        "sh.brew.bottle.size": "165756303",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.3.9-68-g868c3dc\",\"changed_files\":[\"libexec/gcc/x86_64-apple-darwin22/14/install-tools/mkheaders\",\"ChangeLog\",\"lib/gcc/current/gcc/x86_64-apple-darwin22/14/plugin/include/configargs.h\",\"lib/gcc/current/gcc/x86_64-apple-darwin22/14/plugin/include/diagnostic.h\",\"lib/gcc/current/libstdc++.6.dylib-gdb.py\"],\"source_modified_time\":1715066438,\"compiler\":\"clang\",\"runtime_dependencies\":[{\"full_name\":\"gmp\",\"version\":\"6.3.0\",\"revision\":0,\"pkg_version\":\"6.3.0\",\"declared_directly\":true},{\"full_name\":\"isl\",\"version\":\"0.26\",\"revision\":0,\"pkg_version\":\"0.26\",\"declared_directly\":true},{\"full_name\":\"mpfr\",\"version\":\"4.2.1\",\"revision\":0,\"pkg_version\":\"4.2.1\",\"declared_directly\":true},{\"full_name\":\"libmpc\",\"version\":\"1.3.1\",\"revision\":0,\"pkg_version\":\"1.3.1\",\"declared_directly\":true},{\"full_name\":\"lz4\",\"version\":\"1.9.4\",\"revision\":0,\"pkg_version\":\"1.9.4\",\"declared_directly\":false},{\"full_name\":\"xz\",\"version\":\"5.4.6\",\"revision\":0,\"pkg_version\":\"5.4.6\",\"declared_directly\":false},{\"full_name\":\"zstd\",\"version\":\"1.5.6\",\"revision\":0,\"pkg_version\":\"1.5.6\",\"declared_directly\":true}],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 13.6\",\"cpu_family\":\"penryn\",\"xcode\":\"15.2\",\"clt\":\"15.1.0.0.1.1700200546\",\"preferred_perl\":\"5.30\"}}",
+        "sh.brew.path_exec_files": "bin/gm2,bin/gcc-14,bin/x86_64-apple-darwin22-gcc-nm-14,bin/gcc-nm-14,bin/gfortran,bin/gm2-14,bin/g++-14,bin/gcc-ar-14,bin/x86_64-apple-darwin22-gcc-ar-14,bin/gcov-14,bin/x86_64-apple-darwin22-gcc-ranlib-14,bin/x86_64-apple-darwin22-c++-14,bin/x86_64-apple-darwin22-gfortran-14,bin/lto-dump-14,bin/gcc-ranlib-14,bin/gcov-dump-14,bin/gfortran-14,bin/c++-14,bin/x86_64-apple-darwin22-gm2-14,bin/gcov-tool-14,bin/cpp-14,bin/x86_64-apple-darwin22-g++-14,bin/x86_64-apple-darwin22-gcc-14"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:57c72c6328385281f439c53f39fcbc675334be62af9353eb94b303803c3975df",
+      "size": 3874,
+      "platform": {
+        "architecture": "amd64",
+        "os": "linux",
+        "os.version": "Ubuntu 22.04.4"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "14.1.0_2.x86_64_linux",
+        "sh.brew.bottle.cpu.variant": "core2",
+        "sh.brew.bottle.digest": "43f2a32e78d80b34474723d215347cb4be7c6ab1e6b3d42576bb202e1bbdae6c",
+        "sh.brew.bottle.glibc.version": "2.35",
+        "sh.brew.bottle.size": "160850428",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.3.9-68-g868c3dc\",\"changed_files\":[\"libexec/gcc/x86_64-pc-linux-gnu/14/install-tools/mkheaders\",\"lib/gcc/current/gcc/x86_64-pc-linux-gnu/14/plugin/include/auto-host.h\",\"lib/gcc/current/gcc/x86_64-pc-linux-gnu/14/plugin/include/configargs.h\",\"lib/gcc/current/libstdc++.so.6.0.33-gdb.py\",\"libexec/gcc/x86_64-pc-linux-gnu/14/liblto_plugin.la\"],\"source_modified_time\":1715066438,\"stdlib\":\"libstdcxx\",\"compiler\":\"gcc-11\",\"runtime_dependencies\":[{\"full_name\":\"gmp\",\"version\":\"6.3.0\",\"revision\":0,\"pkg_version\":\"6.3.0\",\"declared_directly\":true},{\"full_name\":\"isl\",\"version\":\"0.26\",\"revision\":0,\"pkg_version\":\"0.26\",\"declared_directly\":true},{\"full_name\":\"mpfr\",\"version\":\"4.2.1\",\"revision\":0,\"pkg_version\":\"4.2.1\",\"declared_directly\":true},{\"full_name\":\"libmpc\",\"version\":\"1.3.1\",\"revision\":0,\"pkg_version\":\"1.3.1\",\"declared_directly\":true},{\"full_name\":\"lz4\",\"version\":\"1.9.4\",\"revision\":0,\"pkg_version\":\"1.9.4\",\"declared_directly\":false},{\"full_name\":\"xz\",\"version\":\"5.4.6\",\"revision\":0,\"pkg_version\":\"5.4.6\",\"declared_directly\":false},{\"full_name\":\"zlib\",\"version\":\"1.3.1\",\"revision\":0,\"pkg_version\":\"1.3.1\",\"declared_directly\":true},{\"full_name\":\"zstd\",\"version\":\"1.5.6\",\"revision\":0,\"pkg_version\":\"1.5.6\",\"declared_directly\":true},{\"full_name\":\"binutils\",\"version\":\"2.42\",\"revision\":0,\"pkg_version\":\"2.42\",\"declared_directly\":true}],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Linux\",\"os_version\":\"Ubuntu 22.04.4\",\"cpu_family\":\"zen3\",\"glibc_version\":\"2.35\",\"oldest_cpu_family\":\"core2\"}}",
+        "sh.brew.path_exec_files": "bin/x86_64-pc-linux-gnu-gcc-nm-14,bin/lto-dump-14,bin/gcov-tool-14,bin/c++-14,bin/gm2-14,bin/gfortran,bin/gcc-ar-14,bin/x86_64-pc-linux-gnu-gcc-ranlib-14,bin/gm2,bin/gcc-ranlib-14,bin/gcov-dump-14,bin/x86_64-pc-linux-gnu-gcc-ar-14,bin/gfortran-14,bin/g++-14,bin/gcov-14,bin/gcc-14,bin/cpp-14,bin/gcc-nm-14,bin/x86_64-pc-linux-gnu-g++-14,bin/x86_64-pc-linux-gnu-gcc-14,bin/x86_64-pc-linux-gnu-gm2-14,bin/x86_64-pc-linux-gnu-gfortran-14,bin/x86_64-pc-linux-gnu-c++-14"
+      }
+    }
+  ],
+  "annotations": {
+    "com.github.package.type": "homebrew_bottle",
+    "org.opencontainers.image.created": "2024-07-12",
+    "org.opencontainers.image.description": "GNU compiler collection",
+    "org.opencontainers.image.documentation": "https://formulae.brew.sh/formula/gcc",
+    "org.opencontainers.image.license": "GPL-3.0-or-later with GCC-exception-3.1",
+    "org.opencontainers.image.ref.name": "14.1.0_2",
+    "org.opencontainers.image.revision": "eb295ed928ac94e786ea6422400e9064371b8390",
+    "org.opencontainers.image.source": "https://github.com/homebrew/homebrew-core/blob/eb295ed928ac94e786ea6422400e9064371b8390/Formula/g/gcc.rb",
+    "org.opencontainers.image.title": "gcc",
+    "org.opencontainers.image.url": "https://gcc.gnu.org/",
+    "org.opencontainers.image.vendor": "homebrew",
+    "org.opencontainers.image.version": "14.1.0_2"
+  }
+}

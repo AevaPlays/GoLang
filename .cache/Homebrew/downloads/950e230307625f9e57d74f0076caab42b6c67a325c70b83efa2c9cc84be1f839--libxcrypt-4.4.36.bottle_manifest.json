@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 2,
+  "manifests": [
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:f376e9879df11130e233228eb9738fe78894e3dd4e60fc3719f194ca6349ced5",
+      "size": 2000,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 11.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "4.4.36.big_sur",
+        "sh.brew.bottle.digest": "ca6918b378488e583071841562c5ce1632053124b2916951bb968478033b99f1",
+        "sh.brew.bottle.size": "119059",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.0.27-8-g66fc022\",\"changed_files\":[\"lib/pkgconfig/libxcrypt.pc\"],\"source_modified_time\":1688579904,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 11.7\",\"cpu_family\":\"penryn\",\"xcode\":\"13.2.1\",\"clt\":\"13.2.0.0.1.1638488800\",\"preferred_perl\":\"5.30\"}}"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:a92afbf20b6b86008ad9f9bfe0844d074589e66de342399ec3f5ea4f8153da2c",
+      "size": 2017,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 12.6"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "4.4.36.arm64_monterey",
+        "sh.brew.bottle.digest": "aecdd70eeff240670db9c78bb147623ba1d23e2b2ebbe7cb92e57ea1d03b8d20",
+        "sh.brew.bottle.size": "122314",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.0.27-8-g66fc022\",\"changed_files\":[\"lib/pkgconfig/libxcrypt.pc\"],\"source_modified_time\":1688579904,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 12.6\",\"cpu_family\":\"dunno\",\"xcode\":\"14.2\",\"clt\":\"14.2.0.0.1.1668646533\",\"preferred_perl\":\"5.30\"}}"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:a436b167900eb2d3126f49e58eacab3cd54fdc5c9c342cd6ca4a99b07caad6d8",
+      "size": 1998,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 13.3"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "4.4.36.ventura",
+        "sh.brew.bottle.digest": "6fc07249ae12fef0b10f26aa56d3a52b26c285593ed416d6cb5589e8455c58b9",
+        "sh.brew.bottle.size": "119507",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.0.27-8-g66fc022\",\"changed_files\":[\"lib/pkgconfig/libxcrypt.pc\"],\"source_modified_time\":1688579904,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 13.3\",\"cpu_family\":\"penryn\",\"xcode\":\"14.3\",\"clt\":\"14.3.0.0.1.1679647830\",\"preferred_perl\":\"5.30\"}}"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:07236fed7f0987c718224ef0e68ea39e72555037234b9e75375ee784e7ebcea2",
+      "size": 2083,
+      "platform": {
+        "architecture": "amd64",
+        "os": "linux",
+        "os.version": "5.19.0-1027-gcp"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "4.4.36.x86_64_linux",
+        "sh.brew.bottle.cpu.variant": "core2",
+        "sh.brew.bottle.digest": "ad1c4b570d7a66046038c13345b54337d858a2db78dcfb7e90a2b21adc1d6802",
+        "sh.brew.bottle.glibc.version": "2.35",
+        "sh.brew.bottle.size": "129432",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.0.27-8-g66fc022\",\"changed_files\":[\"lib/pkgconfig/libxcrypt.pc\"],\"source_modified_time\":1688579904,\"compiler\":\"gcc-11\",\"runtime_dependencies\":[],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Linux\",\"os_version\":\"5.19.0-1027-gcp\",\"cpu_family\":\"broadwell\",\"glibc_version\":\"2.35\",\"oldest_cpu_family\":\"core2\"}}"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:fb941629e6ea542f3991067b164c0678bf0e12ce84e7c6368e96462424d00a79",
+      "size": 2014,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 13.3"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "4.4.36.arm64_ventura",
+        "sh.brew.bottle.digest": "95e6481674d9f4cd29bdeb45f0efb5eda7c96cab827212acceda923d27a52a66",
+        "sh.brew.bottle.size": "122435",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.0.27-8-g66fc022\",\"changed_files\":[\"lib/pkgconfig/libxcrypt.pc\"],\"source_modified_time\":1688579904,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 13.3\",\"cpu_family\":\"dunno\",\"xcode\":\"14.3\",\"clt\":\"14.3.0.0.1.1679647830\",\"preferred_perl\":\"5.30\"}}"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:2a975181b5b72af09e696bf919e9c0f7361efa25f91d51af32835f32f51ceeeb",
+      "size": 2001,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 12.6"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "4.4.36.monterey",
+        "sh.brew.bottle.digest": "92fdac7885e9f441437725c76059b58386445951fec07bad2bc88af873333e2b",
+        "sh.brew.bottle.size": "118746",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.0.27-8-g66fc022\",\"changed_files\":[\"lib/pkgconfig/libxcrypt.pc\"],\"source_modified_time\":1688579904,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 12.6\",\"cpu_family\":\"penryn\",\"xcode\":\"14.2\",\"clt\":\"14.2.0.0.1.1668646533\",\"preferred_perl\":\"5.30\"}}"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:849740c5134a03cc63eeaf9367aa63c9e4ac598b7dc6c2ad5b25a67c19a55e48",
+      "size": 2033,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 11.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "4.4.36.arm64_big_sur",
+        "sh.brew.bottle.digest": "81f38fded3d8f8a10657051bfbe8a0660b5b60d691c42177638c72d6181e092e",
+        "sh.brew.bottle.size": "122512",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.0.27-8-g66fc022\",\"changed_files\":[\"lib/pkgconfig/libxcrypt.pc\"],\"source_modified_time\":1688579904,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 11.7\",\"cpu_family\":\"arm_firestorm_icestorm\",\"xcode\":\"13.2.1\",\"clt\":\"13.2.0.0.1.1638488800\",\"preferred_perl\":\"5.30\"}}"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:8008d5f3c4f693d9878abf87c523eb2a7d87229ca61be4c83e183ba712e1363e",
+      "size": 2010,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 14"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "4.4.36.arm64_sonoma",
+        "sh.brew.bottle.digest": "605b2d35f9ca3ef6adb5d0d4a9f0de1549d00bff742b8243fbb14e1dae38dee9",
+        "sh.brew.bottle.size": "122740",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.1.11-25-gc953076\",\"changed_files\":[\"lib/pkgconfig/libxcrypt.pc\"],\"source_modified_time\":1688579904,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 14\",\"cpu_family\":\"dunno\",\"xcode\":\"15.0\",\"clt\":\"15.0.0.0.1.1694021235\",\"preferred_perl\":\"5.34\"}}"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:e62a34ae3863c78fcbc0fd2d62d4e77b3e62e70e164c7e55e8c04ad29555cddd",
+      "size": 1994,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 14"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "4.4.36.sonoma",
+        "sh.brew.bottle.digest": "d918088f5ae5c728ee3da95dbff9b4eb2454c2d9b6cb0a61aa1b20aaa67c6428",
+        "sh.brew.bottle.size": "119194",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.1.11-25-gc953076\",\"changed_files\":[\"lib/pkgconfig/libxcrypt.pc\"],\"source_modified_time\":1688579904,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 14\",\"cpu_family\":\"penryn\",\"xcode\":\"15.0\",\"clt\":\"15.0.0.0.1.1694021235\",\"preferred_perl\":\"5.34\"}}"
+      }
+    }
+  ],
+  "annotations": {
+    "com.github.package.type": "homebrew_bottle",
+    "org.opencontainers.image.created": "2023-07-05",
+    "org.opencontainers.image.description": "Extended crypt library for descrypt, md5crypt, bcrypt, and others",
+    "org.opencontainers.image.documentation": "https://formulae.brew.sh/formula/libxcrypt",
+    "org.opencontainers.image.license": "LGPL-2.1-or-later",
+    "org.opencontainers.image.ref.name": "4.4.36",
+    "org.opencontainers.image.revision": "92af006b7372bda1566294bcd911a8c5646d5632",
+    "org.opencontainers.image.source": "https://github.com/homebrew/homebrew-core/blob/92af006b7372bda1566294bcd911a8c5646d5632/Formula/libxcrypt.rb",
+    "org.opencontainers.image.title": "libxcrypt",
+    "org.opencontainers.image.url": "https://github.com/besser82/libxcrypt",
+    "org.opencontainers.image.vendor": "homebrew",
+    "org.opencontainers.image.version": "4.4.36"
+  }
+}

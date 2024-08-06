@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 2,
+  "manifests": [
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:b614d91d15bd1ba71a8b313af8c5246073876b5d3f658e0ff266afcc0135663e",
+      "size": 1947,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 12.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.61.0.arm64_monterey",
+        "sh.brew.bottle.digest": "672e22bd4d9782c797bb74d56bd644f4227a130d600a142488fca71850f6b1b6",
+        "sh.brew.bottle.size": "228635",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.2.16-79-g74da9e7\",\"changed_files\":[\"lib/pkgconfig/libnghttp2.pc\"],\"source_modified_time\":1712220186,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 12.7\",\"cpu_family\":\"dunno\",\"xcode\":\"14.2\",\"clt\":\"14.2.0.0.1.1668646533\",\"preferred_perl\":\"5.30\"}}"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:3f844c790e782b44d2c4bffbd7944e7368764a9d70f352897207ccabc22dde3e",
+      "size": 1941,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 14.4"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.61.0.arm64_sonoma",
+        "sh.brew.bottle.digest": "6bd6cd9fad916829f98adbd9823545a09b0c147475cb4aa3caaa1f3a9e8104e0",
+        "sh.brew.bottle.size": "229616",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.2.16-79-g74da9e7\",\"changed_files\":[\"lib/pkgconfig/libnghttp2.pc\"],\"source_modified_time\":1712220186,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 14.4\",\"cpu_family\":\"dunno\",\"xcode\":\"15.3\",\"clt\":\"15.3.0.0.1.1708646388\",\"preferred_perl\":\"5.34\"}}"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:fb827a775e0fe5521dc6fc652b053ffab063377af5639cab911a0dc3cddca0e4",
+      "size": 1944,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 13.6"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.61.0.arm64_ventura",
+        "sh.brew.bottle.digest": "e4786ec79633f4158fac1d95bd22a3706570b0f0d1709bf4038055d508cc97cf",
+        "sh.brew.bottle.size": "229614",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.2.16-79-g74da9e7\",\"changed_files\":[\"lib/pkgconfig/libnghttp2.pc\"],\"source_modified_time\":1712220186,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 13.6\",\"cpu_family\":\"dunno\",\"xcode\":\"15.2\",\"clt\":\"15.1.0.0.1.1700200546\",\"preferred_perl\":\"5.30\"}}"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:867da94331f01c8678bbd76131c4e1f1b170cf7cb70aec292cf3af6e21b50104",
+      "size": 1931,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 12.7"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.61.0.monterey",
+        "sh.brew.bottle.digest": "3b33bcce665afcc32282b9d44809c3a3634b2bbe853b22933b2ea91554848ca4",
+        "sh.brew.bottle.size": "228176",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.2.16-79-g74da9e7\",\"changed_files\":[\"lib/pkgconfig/libnghttp2.pc\"],\"source_modified_time\":1712220186,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 12.7\",\"cpu_family\":\"penryn\",\"xcode\":\"14.2\",\"clt\":\"14.2.0.0.1.1668646533\",\"preferred_perl\":\"5.30\"}}"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:bc6bbdfb046353aac47c73bd7fddb9d116e1670841d1644366a51327a3c6d3a2",
+      "size": 1925,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 14.4"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.61.0.sonoma",
+        "sh.brew.bottle.digest": "521b7adde05bba1b4de7b22aa07ac73d73b2c9cc922ef1950b0d6113cbde240e",
+        "sh.brew.bottle.size": "228384",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.2.16-79-g74da9e7\",\"changed_files\":[\"lib/pkgconfig/libnghttp2.pc\"],\"source_modified_time\":1712220186,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 14.4\",\"cpu_family\":\"penryn\",\"xcode\":\"15.3\",\"clt\":\"15.3.0.0.1.1708646388\",\"preferred_perl\":\"5.34\"}}"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:3a67637fcda48270bb6f13bfd95a4159d0233a70ce43981b0b32b2ef32d52e5e",
+      "size": 1928,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 13.6"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.61.0.ventura",
+        "sh.brew.bottle.digest": "c6cc863e6b9097290045efaa70afcbcd637ac51ff5ccf72e53a2663cee84cd35",
+        "sh.brew.bottle.size": "228610",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.2.16-79-g74da9e7\",\"changed_files\":[\"lib/pkgconfig/libnghttp2.pc\"],\"source_modified_time\":1712220186,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 13.6\",\"cpu_family\":\"penryn\",\"xcode\":\"15.2\",\"clt\":\"15.1.0.0.1.1700200546\",\"preferred_perl\":\"5.30\"}}"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:5b424d8d2b38bc628ed15c2b5b1ac1aa99a25a24dd8917b4afff76bed50fc6d6",
+      "size": 2006,
+      "platform": {
+        "architecture": "amd64",
+        "os": "linux",
+        "os.version": "Ubuntu 22.04.4"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "1.61.0.x86_64_linux",
+        "sh.brew.bottle.cpu.variant": "core2",
+        "sh.brew.bottle.digest": "3e377888fc08a7cf4e86db0d8a513727f2ab54bea032fb43e0e37bf1c523db3c",
+        "sh.brew.bottle.glibc.version": "2.35",
+        "sh.brew.bottle.size": "262212",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.2.16-79-g74da9e7\",\"changed_files\":[\"lib/pkgconfig/libnghttp2.pc\"],\"source_modified_time\":1712220186,\"compiler\":\"gcc-11\",\"runtime_dependencies\":[],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Linux\",\"os_version\":\"Ubuntu 22.04.4\",\"cpu_family\":\"zen\",\"glibc_version\":\"2.35\",\"oldest_cpu_family\":\"core2\"}}"
+      }
+    }
+  ],
+  "annotations": {
+    "com.github.package.type": "homebrew_bottle",
+    "org.opencontainers.image.created": "2024-04-04",
+    "org.opencontainers.image.description": "HTTP/2 C Library",
+    "org.opencontainers.image.documentation": "https://formulae.brew.sh/formula/libnghttp2",
+    "org.opencontainers.image.license": "MIT",
+    "org.opencontainers.image.ref.name": "1.61.0",
+    "org.opencontainers.image.revision": "7c671b5a75ca2bb6af01a168b81268267c7bd9e0",
+    "org.opencontainers.image.source": "https://github.com/homebrew/homebrew-core/blob/7c671b5a75ca2bb6af01a168b81268267c7bd9e0/Formula/lib/libnghttp2.rb",
+    "org.opencontainers.image.title": "libnghttp2",
+    "org.opencontainers.image.url": "https://nghttp2.org/",
+    "org.opencontainers.image.vendor": "homebrew",
+    "org.opencontainers.image.version": "1.61.0"
+  }
+}

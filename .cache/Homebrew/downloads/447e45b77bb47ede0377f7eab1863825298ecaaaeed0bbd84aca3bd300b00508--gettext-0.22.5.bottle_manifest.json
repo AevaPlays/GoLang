@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 2,
+  "manifests": [
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:7343f8dc38a14638b12da06f6a33b79341f5b2cd5f6b386211123e3f76c0d3a4",
+      "size": 2148,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 12.6"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "0.22.5.arm64_monterey",
+        "sh.brew.bottle.digest": "2707884e348a412db35279bdd713c9026c1b1cf40fcc67fc562e68b26189bb86",
+        "sh.brew.bottle.size": "10675879",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.2.9-73-gb8243d0\",\"changed_files\":[\"bin/autopoint\",\"bin/gettextize\",\"lib/gettext/user-email\",\"share/doc/gettext/examples/installpaths\",\"share/man/man1/gettext.1\",\"share/man/man1/ngettext.1\"],\"source_modified_time\":1708534484,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 12.6\",\"cpu_family\":\"dunno\",\"xcode\":\"14.2\",\"clt\":\"14.2.0.0.1.1668646533\",\"preferred_perl\":\"5.30\"}}"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:b289c6d78db7f44bd6d0e897d1c2040c27b7b13704f5f586b91a295a122b2fbe",
+      "size": 2140,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 14"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "0.22.5.arm64_sonoma",
+        "sh.brew.bottle.digest": "4b5b6cb0692b4606b9220fcbc9da3ab546234348dc87ef8033830e22c4c7bdb1",
+        "sh.brew.bottle.size": "10658060",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.2.9-73-gb8243d0\",\"changed_files\":[\"bin/autopoint\",\"bin/gettextize\",\"lib/gettext/user-email\",\"share/doc/gettext/examples/installpaths\",\"share/man/man1/gettext.1\",\"share/man/man1/ngettext.1\"],\"source_modified_time\":1708534484,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 14\",\"cpu_family\":\"dunno\",\"xcode\":\"15.1\",\"clt\":\"15.1.0.0.1.1700200546\",\"preferred_perl\":\"5.34\"}}"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:036bff7f16e6a158b65c7868672e43a3b6527a8b57c165dc88b1081b29cbb045",
+      "size": 2145,
+      "platform": {
+        "architecture": "arm64",
+        "os": "darwin",
+        "os.version": "macOS 13.6"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "0.22.5.arm64_ventura",
+        "sh.brew.bottle.digest": "06ee5992f8a7dbf85a1b0e4c6311029cefda6d70852e5abd28f2e8e30d27cfcf",
+        "sh.brew.bottle.size": "10661359",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.2.9-73-gb8243d0\",\"changed_files\":[\"bin/autopoint\",\"bin/gettextize\",\"lib/gettext/user-email\",\"share/doc/gettext/examples/installpaths\",\"share/man/man1/gettext.1\",\"share/man/man1/ngettext.1\"],\"source_modified_time\":1708534484,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"arm64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 13.6\",\"cpu_family\":\"dunno\",\"xcode\":\"15.1\",\"clt\":\"15.1.0.0.1.1700200546\",\"preferred_perl\":\"5.30\"}}"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:836964e24d0702c3913ff31423bfded3d25a0af939e008527bcb8f0097492ac5",
+      "size": 2470,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 12.6"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "0.22.5.monterey",
+        "sh.brew.bottle.digest": "93211634913a6762dbf0e50dd644b9c932ec19124c4500f97228fbff80b0821c",
+        "sh.brew.bottle.size": "10659424",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.2.9-73-gb8243d0\",\"changed_files\":[\"bin/autopoint\",\"bin/gettextize\",\"lib/gettext/user-email\",\"share/doc/gettext/examples/hello-c++-kde/autogen.sh\",\"share/aclocal/build-to-host.m4\",\"share/aclocal/lib-link.m4\",\"share/aclocal/lib-prefix.m4\",\"share/doc/gettext/examples/hello-c++-kde/admin/acinclude.m4.in\",\"share/doc/gettext/examples/hello-c++-kde/admin/libtool.m4.in\",\"share/doc/gettext/examples/hello-c++-qt/m4/qt.m4\",\"share/doc/gettext/examples/installpaths\",\"share/man/man1/gettext.1\",\"share/man/man1/ngettext.1\"],\"source_modified_time\":1708534484,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 12.6\",\"cpu_family\":\"penryn\",\"xcode\":\"14.2\",\"clt\":\"14.2.0.0.1.1668646533\",\"preferred_perl\":\"5.30\"}}"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:660451a4ca6d0dc741eebf5c8573708a5810fcf3f5d9a37f7d367384c8728750",
+      "size": 2462,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 14"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "0.22.5.sonoma",
+        "sh.brew.bottle.digest": "13492dddf82cad8dcb20d1c6375138a0712ce8e3c25b612256672446175c9727",
+        "sh.brew.bottle.size": "10636299",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.2.9-73-gb8243d0\",\"changed_files\":[\"bin/autopoint\",\"bin/gettextize\",\"lib/gettext/user-email\",\"share/doc/gettext/examples/hello-c++-kde/autogen.sh\",\"share/aclocal/build-to-host.m4\",\"share/aclocal/lib-link.m4\",\"share/aclocal/lib-prefix.m4\",\"share/doc/gettext/examples/hello-c++-kde/admin/acinclude.m4.in\",\"share/doc/gettext/examples/hello-c++-kde/admin/libtool.m4.in\",\"share/doc/gettext/examples/hello-c++-qt/m4/qt.m4\",\"share/doc/gettext/examples/installpaths\",\"share/man/man1/gettext.1\",\"share/man/man1/ngettext.1\"],\"source_modified_time\":1708534484,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 14\",\"cpu_family\":\"penryn\",\"xcode\":\"15.1\",\"clt\":\"15.1.0.0.1.1700200546\",\"preferred_perl\":\"5.34\"}}"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:c35640225e307139ef5b6d2a502f75ba80b957bc40f4973f5fde41d9f17799eb",
+      "size": 2467,
+      "platform": {
+        "architecture": "amd64",
+        "os": "darwin",
+        "os.version": "macOS 13.6"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "0.22.5.ventura",
+        "sh.brew.bottle.digest": "1a35820de97aa8d93019d64f7add5443bcf1c14f05bd249e670e7ca0f0fc6b2a",
+        "sh.brew.bottle.size": "10638159",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.2.9-73-gb8243d0\",\"changed_files\":[\"bin/autopoint\",\"bin/gettextize\",\"lib/gettext/user-email\",\"share/doc/gettext/examples/hello-c++-kde/autogen.sh\",\"share/aclocal/build-to-host.m4\",\"share/aclocal/lib-link.m4\",\"share/aclocal/lib-prefix.m4\",\"share/doc/gettext/examples/hello-c++-kde/admin/acinclude.m4.in\",\"share/doc/gettext/examples/hello-c++-kde/admin/libtool.m4.in\",\"share/doc/gettext/examples/hello-c++-qt/m4/qt.m4\",\"share/doc/gettext/examples/installpaths\",\"share/man/man1/gettext.1\",\"share/man/man1/ngettext.1\"],\"source_modified_time\":1708534484,\"compiler\":\"clang\",\"runtime_dependencies\":[],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Macintosh\",\"os_version\":\"macOS 13.6\",\"cpu_family\":\"penryn\",\"xcode\":\"15.1\",\"clt\":\"15.1.0.0.1.1700200546\",\"preferred_perl\":\"5.30\"}}"
+      }
+    },
+    {
+      "mediaType": "application/vnd.oci.image.manifest.v1+json",
+      "digest": "sha256:83f7e10d84e199ad118173104f206a71844c16c13d1022890598ac9b67b04091",
+      "size": 2817,
+      "platform": {
+        "architecture": "amd64",
+        "os": "linux",
+        "os.version": "Ubuntu 22.04.3"
+      },
+      "annotations": {
+        "org.opencontainers.image.ref.name": "0.22.5.x86_64_linux",
+        "sh.brew.bottle.cpu.variant": "core2",
+        "sh.brew.bottle.digest": "11f57f3c216f3603a194fe96d22ee05b2d01fbbaeb4a0047ed43cee25d29f9aa",
+        "sh.brew.bottle.glibc.version": "2.35",
+        "sh.brew.bottle.size": "11115776",
+        "sh.brew.tab": "{\"homebrew_version\":\"4.2.9-73-gb8243d0\",\"changed_files\":[\"bin/autopoint\",\"bin/gettextize\",\"lib/gettext/user-email\",\"share/doc/gettext/examples/installpaths\",\"share/man/man1/gettext.1\",\"share/man/man1/ngettext.1\"],\"source_modified_time\":1708534484,\"stdlib\":\"libstdcxx\",\"compiler\":\"gcc-11\",\"runtime_dependencies\":[{\"full_name\":\"icu4c\",\"version\":\"73.2\",\"revision\":0,\"pkg_version\":\"73.2\",\"declared_directly\":false},{\"full_name\":\"ncurses\",\"version\":\"6.4\",\"revision\":0,\"pkg_version\":\"6.4\",\"declared_directly\":true},{\"full_name\":\"readline\",\"version\":\"8.2.7\",\"revision\":0,\"pkg_version\":\"8.2.7\",\"declared_directly\":false},{\"full_name\":\"zlib\",\"version\":\"1.3.1\",\"revision\":0,\"pkg_version\":\"1.3.1\",\"declared_directly\":false},{\"full_name\":\"libxml2\",\"version\":\"2.12.5\",\"revision\":0,\"pkg_version\":\"2.12.5\",\"declared_directly\":true}],\"arch\":\"x86_64\",\"built_on\":{\"os\":\"Linux\",\"os_version\":\"Ubuntu 22.04.3\",\"cpu_family\":\"zen3\",\"glibc_version\":\"2.35\",\"oldest_cpu_family\":\"core2\"}}"
+      }
+    }
+  ],
+  "annotations": {
+    "com.github.package.type": "homebrew_bottle",
+    "org.opencontainers.image.created": "2024-02-22",
+    "org.opencontainers.image.description": "GNU internationalization (i18n) and localization (l10n) library",
+    "org.opencontainers.image.documentation": "https://formulae.brew.sh/formula/gettext",
+    "org.opencontainers.image.license": "GPL-3.0-or-later",
+    "org.opencontainers.image.ref.name": "0.22.5",
+    "org.opencontainers.image.revision": "4c605a4ac27f58d7f00afa1b0e621412b970392f",
+    "org.opencontainers.image.source": "https://github.com/homebrew/homebrew-core/blob/4c605a4ac27f58d7f00afa1b0e621412b970392f/Formula/g/gettext.rb",
+    "org.opencontainers.image.title": "gettext",
+    "org.opencontainers.image.url": "https://www.gnu.org/software/gettext/",
+    "org.opencontainers.image.vendor": "homebrew",
+    "org.opencontainers.image.version": "0.22.5"
+  }
+}
