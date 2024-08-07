@@ -28,6 +28,10 @@ func Doop(a int, op string, b int) int {
 			return result
 		}
 
+	case "%":
+		result := a % b
+		return result
+
 	default:
 		result := 0
 		return result
