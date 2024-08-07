@@ -1,12 +1,22 @@
 package sprint
 
-import "strconv"
+//import "strconv"
 
-func IntVsFloat(i int, f float32) (string, string) {
+func IntVsFloat(i int, f float32) string {
 
-	convert_i := strconv.Itoa(i)
-	float_f := float64(f)
-	convert_f := strconv.FormatFloat(float_f, 'f', -1, 32)
-	return convert_i, convert_f
+	var text string
+	convert_i := float32(i)
+
+	if convert_i > f {
+
+		text := "Integer"
+		return text
+	} else if convert_i < f {
+
+		text := "Float"
+		return text
+	}
+
+	return text
 
 }
