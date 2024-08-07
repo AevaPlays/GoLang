@@ -20,7 +20,7 @@ func Season(month string) string {
 		return month
 
 	default:
-		error := ("Invalid input: " + month)
+		error := ("invalid input: " + month)
 		return error
 
 	}
