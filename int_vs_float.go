@@ -15,6 +15,10 @@ func IntVsFloat(i int, f float32) string {
 
 		text := "Float"
 		return text
+	} else if convert_i == f {
+
+		text := "Same"
+		return text
 	}
 
 	return text
