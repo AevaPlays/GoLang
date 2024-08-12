@@ -1,6 +1,6 @@
 package sprint
 
-// filters subarrays where the sum of elements is >= limit
+// FilterBySum filters subarrays where the sum of elements is >= limit
 func FilterBySum(arr [][]int, limit int) [][]int {
     var result [][]int // Create an empty 2D slice to store the result
 
