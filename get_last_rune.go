@@ -1,3 +1,5 @@
+package sprint
+
 func GetLastRune(s string) rune {
 
 	runes := []rune(s)
