@@ -2,16 +2,16 @@ package sprint
 
 func StrReverse(s string) string {
 
-	var result string
-	for i := 0; i < len(s); i++ {
-		if s[i] >= 'a' && s[i] <= 'z' {
-			result += string('z' - (s[i] - 'a'))
-		} else if s[i] >= 'A' && s[i] <= 'Z' {
-			result += string('Z' - (s[i] - 'A'))
-		} else {
-			result += string(s[i])
-		}
+	runes := []rune(s)
+	s_start := 0
+	s_end := len([]rune(s)) - 1
+
+	for s_start < s_end {
+
+		runes[s_end], runes[s_start] = runes[s_start], runes[s_end]
+		s_end--
+		s_start++
 	}
 
-	return result
+	return string(runes)
 }
