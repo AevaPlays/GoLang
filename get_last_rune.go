@@ -1,7 +1,6 @@
-package sprint
-
 func GetLastRune(s string) rune {
 
-	return []rune(s)[len(s) - 1]
+	runes := []rune(s)
+    return runes[len(runes) - 1]
 
 }
