@@ -10,14 +10,15 @@ func NbrBase(n int, base string) string {
 
 	seen := make(map[rune]bool)
 	for _, char := range base {
-        if char == '+' || char == '-' || seen[char] {
-            return "NV"
-        }
-        seen[char] = true
-    }
+		if char == '+' || char == '-' || seen[char] {
+			return "NV"
+		}
+		seen[char] = true
+	}
 
 	if n == 0 {
-        return string(base[0])
+		return string(base[0])
+	}
 
 	isNegative := n < 0
 	if isNegative {
