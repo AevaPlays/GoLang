@@ -4,8 +4,9 @@ func NbrBase(n int, base string) string {
 
 	var result string
 
+	seen := make(map[rune]bool)
 	for _, char := range base {
-		if char == '+' || char == '-' || len(base) < 2 {
+		if char == '+' || char == '-' || seen[char] {
 			return "NV"
 		}
 	}
