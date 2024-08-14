@@ -19,7 +19,7 @@ func ToCapitalCase(s string) string {
 	}
 
 	for i := 1; i < length; i++ {
-		if (text[i-1] == ' ' || text[i-1] == '-' || text[i-1] == '[' || text[i-1] == ']' || text[i-1] == '(' || text[i-1] == ')') && text[i] >= 97 && text[i] <= 122 {
+		if (text[i-1] > 31 && text[i-1] < 65) && text[i] >= 97 && text[i] <= 122 {
 			result += string(text[i] - 32)
 		} else if text[i] >= 65 && text[i] <= 90 && text[i-1] != ' ' {
 			result += string(text[i] + 32)
