@@ -6,11 +6,10 @@ type Point struct {
 	Text string
 }
 
-func MakePoint(x, y float32, text string) Point {
+func PointDiff(p1, p2 Point) Point {
 
-	return Point{
-		X:    x,
-		Y:    y,
-		Text: text,
+	if p1.X > p2.X || (p1.X == p2.X && p1.Y > p2.Y) {
+		return p1
 	}
+	return p2
 }
