@@ -1,24 +1,44 @@
 package sprint
 
-type Circle struct {
-	Radius    float32
-	Diameter  float32
-	Area      float32
-	Perimeter float32
-}
+import (
+	"fmt"
+	"math"
+)
 
-func GetCircle(r float32) Circle {
+func ConvertAnyToAny(nbr, baseFrom, baseTo string) string {
+	decimalValue := 0
+	baseFromLen := len(baseFrom)
+	nbrLen := len(nbr)
 
-	pi := float32(3.14)
-	D := 2 * r
-	A := pi * (r * 2)
-	P := 2 * pi * r
+	for i := 0; i < nbrLen; i++ {
+		digitValue := -1
+		for j := 0; j < baseFromLen; j++ {
+			if nbr[i] == baseFrom[j] {
+				digitValue = j
+				break
+			}
+		}
 
-	return Circle{
+		if digitValue == -1 {
+			return "NV"
+		}
 
-		Radius:    r,
-		Diameter:  D,
-		Area:      A,
-		Perimeter: P,
+		power := nbrLen - i - 1
+		decimalValue += digitValue * int(math.Pow(float64(baseFromLen), float64(power)))
 	}
+
+	if decimalValue == 0 {
+		return string(baseTo[0])
+	}
+
+	baseToLen := len(baseTo)
+	result := ""
+
+	for decimalValue > 0 {
+		remainder := decimalValue % baseToLen
+		result = string(baseTo[remainder]) + result
+		decimalValue /= baseToLen
+	}
+
+	return result
 }
