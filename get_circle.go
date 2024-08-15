@@ -11,7 +11,7 @@ func GetCircle(r float32) Circle {
 
 	pi := float32(3.14)
 	D := 2 * r
-	A := pi * (r * 2)
+	A := pi * (r * r)
 	P := 2 * pi * r
 
 	return Circle{
