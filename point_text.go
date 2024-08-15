@@ -10,7 +10,7 @@ type Point struct {
 
 func PointText(p Point) Point {
 
-	formattedText := fmt.Sprintf("Text at (%v, %v)", p.X, p.Y)
+	formattedText := fmt.Sprintf("Text at (%.6f, %.6f)", p.X, p.Y)
 
 	return Point{
 		X:    p.X,
