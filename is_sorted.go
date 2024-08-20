@@ -1,23 +1,21 @@
 package sprint
 
-func IsSorted(f func(a, b string) int, arr []string, ascending bool) bool {
+func IsSorted(f func(a, b string) int, arr []string) bool {
+    isAscending := true
+    isDescending := true
+
     n := len(arr)
-    
-    if ascending {
-        for i := 0; i < n-1; i++ {
-            if f(arr[i], arr[i+1]) > 0 {
-                return false
-            }
+    for i := 0; i < n-1; i++ {
+        comparison := f(arr[i], arr[i+1])
+        if comparison > 0 {
+            isAscending = false
         }
-    } else {
-        for i := 0; i < n-1; i++ {
-            if f(arr[i], arr[i+1]) < 0 {
-                return false
-            }
+        if comparison < 0 {
+            isDescending = false
         }
     }
     
-    return true
+    return isAscending || isDescending
 }
 
 func StrCompare(a, b string) int {
