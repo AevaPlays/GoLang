@@ -13,7 +13,7 @@ func bubbleSort(arr []int) {
 
 func Overlap(arr1, arr2 []int) []int {
 	if len(arr1) == 0 || len(arr2) == 0 {
-		return []int{}
+		return []
 	}
 
 	count1 := make(map[int]int)
