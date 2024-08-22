@@ -3,14 +3,17 @@ package sprint
 func Payout(amount int, denominations []int) (payout []int) {
 	sort(denominations) // Sort denominations in descending order
 
+	originalAmount := amount // Preserve the original amount
+
 	for _, denom := range denominations {
 		for amount >= denom {
 			amount -= denom
 			payout = append(payout, denom)
 		}
-		if amount == 0 {
-			break
-		}
+	}
+
+	if amount != 0 {
+		return []int{} // Return an empty slice if the exact amount can't be paid
 	}
 
 	return payout
