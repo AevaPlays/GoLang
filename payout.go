@@ -1,28 +1,23 @@
 package sprint
 
 func Payout(amount int, denominations []int) (payout []int) {
-	sort(denominations) // Sort denominations in descending order
-
-	for _, denom := range denominations {
-		for amount >= denom {
-			amount -= denom
-			payout = append(payout, denom)
-		}
-		if amount == 0 {
-			return payout
-		}
-	}
-
-	return nil
-}
-
-func sort(arr []int) {
-	n := len(arr)
-	for i := 0; i < n-1; i++ {
-		for j := 0; j < n-i-1; j++ {
-			if arr[j] < arr[j+1] {
-				arr[j], arr[j+1] = arr[j+1], arr[j]
+	for i := 0; i < len(denominations); i++ {
+		for j := i + 1; j < len(denominations); j++ {
+			if denominations[i] < denominations[j] {
+				denominations[i], denominations[j] = denominations[j], denominations[i]
 			}
 		}
 	}
+
+	for _, denom := range denominations {
+		for amount >= denom {
+			payout = append(payout, denom)
+			amount -= denom
+		}
+	}
+
+	if amount > 0 {
+		return []int{}
+	}
+	return payout
 }
