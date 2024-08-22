@@ -12,6 +12,10 @@ func bubbleSort(arr []int) {
 }
 
 func Overlap(arr1, arr2 []int) []int {
+	if len(arr1) == 0 || len(arr2) == 0 {
+		return nil
+	}
+	
 	count1 := make(map[int]int)
 	count2 := make(map[int]int)
 	
@@ -36,7 +40,9 @@ func Overlap(arr1, arr2 []int) []int {
 		}
 	}
 
-	bubbleSort(common)
+	if len(common) > 0 {
+		bubbleSort(common)
+	}
 
 	return common
 }
