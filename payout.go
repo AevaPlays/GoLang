@@ -1,7 +1,7 @@
 package sprint
 
 func Payout(amount int, denominations []int) (payout []int) {
-	sortDescending(denominations) // Sort denominations in descending order
+	sort(denominations) // Sort denominations in descending order
 
 	for _, denom := range denominations {
 		for amount >= denom {
@@ -13,11 +13,10 @@ func Payout(amount int, denominations []int) (payout []int) {
 		}
 	}
 
-	// If we finish the loop and amount is not zero, return an empty slice
 	return nil
 }
 
-func sortDescending(arr []int) {
+func sort(arr []int) {
 	n := len(arr)
 	for i := 0; i < n-1; i++ {
 		for j := 0; j < n-i-1; j++ {
